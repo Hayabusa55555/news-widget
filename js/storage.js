@@ -1,35 +1,58 @@
 /**
- * 媒体設定を localStorage に保存・読込するモジュール。
- * 「無効にした媒体 ID」を保存するため、初期値（未保存）はすべての媒体が ON になる。
- * 新しい媒体が追加された場合も自動的に ON で表示される。
+ * localStorage の読み書きをまとめるモジュール。
+ * プライベートブラウズ等で localStorage が使えない環境でも例外で画面が止まらないようにする。
  */
 
-/** localStorage のキー名 */
-const STORAGE_KEY = "newsWidget.disabledSources";
+/** localStorage のキー名（他モジュールからも参照する） */
+export const STORAGE_KEYS = {
+  disabledSources: "newsWidget.disabledSources",
+  myKeywords: "newsWidget.myKeywords",
+  bookmarks: "newsWidget.bookmarks",
+  lastView: "newsWidget.lastView",
+};
 
 /**
- * 無効にした媒体 ID の集合を読み込む。
- * プライベートブラウズ等で localStorage が使えない場合は空集合を返す。
- * @returns {Set<string>}
+ * JSON 形式で保存された値を読み込む。
+ * @param {string} key キー名
+ * @param {*} fallback 未保存・読込失敗時に返す値
+ * @returns {*}
  */
-export function loadDisabledSources() {
+export function readJSON(key, fallback) {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    const list = raw ? JSON.parse(raw) : [];
-    return new Set(Array.isArray(list) ? list : []);
+    const raw = localStorage.getItem(key);
+    return raw === null ? fallback : JSON.parse(raw);
   } catch {
-    return new Set();
+    return fallback;
   }
 }
 
 /**
- * 無効にした媒体 ID の集合を保存する。
- * @param {Set<string>} disabled 無効にした媒体 ID
+ * 値を JSON 形式で保存する（保存できない環境では何もしない）。
+ * @param {string} key キー名
+ * @param {*} value 保存する値
  */
-export function saveDisabledSources(disabled) {
+export function writeJSON(key, value) {
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify([...disabled]));
+    localStorage.setItem(key, JSON.stringify(value));
   } catch {
     // 保存できない環境では、その画面を開いている間だけ設定が有効になる
   }
+}
+
+/**
+ * 無効にした媒体 ID の集合を読み込む。
+ * 「無効にした媒体」を保存するため、未保存時はすべての媒体が ON になる。
+ * @returns {Set<string>}
+ */
+export function loadDisabledSources() {
+  const list = readJSON(STORAGE_KEYS.disabledSources, []);
+  return new Set(Array.isArray(list) ? list : []);
+}
+
+/**
+ * 無効にした媒体 ID の集合を保存する。
+ * @param {Set<string>} disabled
+ */
+export function saveDisabledSources(disabled) {
+  writeJSON(STORAGE_KEYS.disabledSources, [...disabled]);
 }

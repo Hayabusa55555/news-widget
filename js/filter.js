@@ -2,14 +2,7 @@
  * 媒体設定と検索キーワードで記事を絞り込むモジュール。
  */
 
-/**
- * 比較用に文字列を正規化する（全角半角の統一・小文字化）。
- * @param {string} text
- * @returns {string}
- */
-function normalize(text) {
-  return (text ?? "").normalize("NFKC").toLowerCase();
-}
+import { itemSearchText, normalize } from "./text.js";
 
 /**
  * 検索キーワードを空白で区切った語の配列にする。
@@ -21,24 +14,23 @@ export function parseKeywords(keyword) {
 }
 
 /**
- * 記事を絞り込む。
- * - 無効にした媒体の記事を除く
- * - すべての検索語が「見出し・抜粋・媒体名」のいずれかに含まれる記事だけを残す（AND 検索）
+ * 無効にした媒体の記事を除く。
  * @param {Array<object>} items 記事一覧
  * @param {Set<string>} disabledSources 無効にした媒体 ID
- * @param {string} keyword 検索キーワード
- * @returns {Array<object>} 絞り込み後の記事一覧
+ * @returns {Array<object>}
  */
-export function filterItems(items, disabledSources, keyword) {
-  const words = parseKeywords(keyword);
+export function filterBySources(items, disabledSources) {
+  return items.filter((item) => !disabledSources.has(item.source));
+}
 
-  return items.filter((item) => {
-    // --- 媒体による絞り込み ---
-    if (disabledSources.has(item.source)) return false;
-
-    // --- キーワードによる絞り込み ---
-    if (words.length === 0) return true;
-    const haystack = normalize(`${item.title} ${item.summary} ${item.source_name}`);
-    return words.every((word) => haystack.includes(word));
-  });
+/**
+ * すべての検索語が「見出し・抜粋・媒体名」のいずれかに含まれるか判定する（AND 検索）。
+ * @param {object} item 記事データ
+ * @param {string[]} words parseKeywords で分割済みの検索語
+ * @returns {boolean} 検索語が空なら常に true
+ */
+export function matchesAllWords(item, words) {
+  if (words.length === 0) return true;
+  const text = itemSearchText(item);
+  return words.every((word) => text.includes(word));
 }

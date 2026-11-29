@@ -21,33 +21,57 @@
   <!-- ===== RSS（ウィジェット・RSS リーダー連携用） ===== -->
   <link rel="alternate" type="application/rss+xml" title="国際・経済ニュース一覧" href="feed.xml">
 
+  <!-- ===== スタイル（基本・タブ・カード・パネルに分割） ===== -->
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/tabs.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/panels.css">
   <script type="module" src="app.js"></script>
 </head>
 <body>
-  <!-- ===== ヘッダー：タイトル・更新日時・媒体設定ボタン ===== -->
+  <!-- ===== ヘッダー：タイトル・更新日時・媒体設定・検索・タブ ===== -->
   <header class="app-header">
-    <div class="app-header__row">
-      <h1 class="app-title">国際・経済ニュース</h1>
-      <button type="button" class="icon-button" id="settings-button"
-              aria-haspopup="dialog" aria-controls="settings-dialog">
-        <span aria-hidden="true">⚙</span> 媒体
-      </button>
-    </div>
-    <p class="updated" id="updated-at" aria-live="polite">読み込み中…</p>
+    <div class="app-header__inner">
+      <div class="app-header__row">
+        <div class="app-header__titles">
+          <h1 class="app-title">国際・経済ニュース</h1>
+          <p class="updated" id="updated-at" aria-live="polite">読み込み中…</p>
+        </div>
+        <button type="button" class="icon-button" id="settings-button"
+                aria-haspopup="dialog" aria-controls="settings-dialog" title="表示する媒体を選ぶ">
+          <span aria-hidden="true">⚙</span><span class="icon-button__label">媒体</span>
+        </button>
+      </div>
 
-    <!-- ===== 検索バー ===== -->
-    <div class="search">
-      <label for="search-input" class="visually-hidden">キーワード検索</label>
-      <input type="search" id="search-input" class="search__input"
-             placeholder="キーワードで絞り込み（スペースで AND）" autocomplete="off" enterkeyhint="search">
+      <!-- 検索バー -->
+      <div class="search">
+        <label for="search-input" class="visually-hidden">キーワード検索</label>
+        <input type="search" id="search-input" class="search__input"
+               placeholder="検索（スペースで AND）" autocomplete="off" enterkeyhint="search">
+      </div>
+
+      <!-- ビュー切り替えタブ（狭い画面では画面下部に固定表示） -->
+      <nav class="tabs" id="view-tabs" role="tablist" aria-label="表示の切り替え"></nav>
     </div>
-    <p class="result-count" id="result-count" aria-live="polite"></p>
   </header>
 
-  <!-- ===== ニュース一覧 ===== -->
+  <!-- ===== メイン：Myニュース設定・件数・ニュース一覧 ===== -->
   <main class="app-main">
-    <ul class="news-list" id="news-list"></ul>
+    <!-- Myニュースのキーワード管理（Myニュース表示中のみ表示） -->
+    <section class="mynews-panel" id="mynews-panel" aria-labelledby="mynews-title" hidden>
+      <h2 class="mynews-panel__title" id="mynews-title">Myニュースのキーワード</h2>
+      <form class="keyword-form" id="keyword-form">
+        <label for="keyword-input" class="visually-hidden">追加するキーワード</label>
+        <input type="text" id="keyword-input" class="keyword-form__input"
+               placeholder="例：AI、半導体、金利" maxlength="20" autocomplete="off" enterkeyhint="done">
+        <button type="submit" class="primary-button">追加</button>
+      </form>
+      <p class="keyword-error" id="keyword-error" role="alert" hidden></p>
+      <ul class="chips" id="keyword-chips" aria-label="登録キーワード"></ul>
+    </section>
+
+    <p class="result-count" id="result-count" aria-live="polite"></p>
+    <ul class="news-list" id="news-list" role="tabpanel"></ul>
     <p class="message" id="message" hidden></p>
   </main>
 

@@ -5,7 +5,7 @@
     <link>https://hayabusa55555.github.io/news-widget/</link>
     <description>日経・NHK・朝日・毎日・読売の国際・経済ニュースの見出し一覧</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:32:55 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:06:22 +0900</lastBuildDate>
     <atom:link href="https://hayabusa55555.github.io/news-widget/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[読売新聞] EVが普及するというシナリオは外れたが…住友商事が進める蓄電池ビジネス</title>
@@ -30,11 +30,11 @@
       <category>朝日新聞</category>
     </item>
     <item>
-      <title>[読売新聞] 猛スピードでＡＩロボ開発する中国、このままだと他国は「下請け」に…日本は「負けられない戦い」へ総力戦</title>
-      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BQk1zREtPZU1LZ3ZIcGxyUS1qOUZadUo4U2ptRXowUzRQeDE1T3B6UUs2TVNlU0pzelI3RlFRMG9kZmNYMkZaellTSGx4amtPXzk4Z0VqbzFPTnc4SGE1RUFfTmk?oc=5</link>
-      <guid isPermaLink="false">1d479a56893f3eb2</guid>
-      <pubDate>Sun, 29 Nov 2026 02:41:05 +0000</pubDate>
-      <category>読売新聞</category>
+      <title>[毎日新聞] 『デューン』監督、『アベンジャーズ』との同日公開に「心底がっかりした」 IMAXとの約束で変更できず</title>
+      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZTHBEMFVEeVdQNm9qOWdkTlZYS25tclJxU0ZVNDlqbHRfelc3emozZEpnSlFha0YtYUNJT2Y4VkdaSUZuSjRNZE5ubEd6VWNvOGNYaFpfb2FmLXAwSWg4cWNibng5WGp2?oc=5</link>
+      <guid isPermaLink="false">8176fc351abe63d8</guid>
+      <pubDate>Sun, 29 Nov 2026 03:00:00 +0000</pubDate>
+      <category>毎日新聞</category>
     </item>
     <item>
       <title>[NHK] “イランが「スターリンク」を米軍基地攻撃に利用”米有力紙</title>
@@ -49,6 +49,13 @@
       <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWQnNDd0pKekV3dVhRVVFIRDh2bGJuZndkdVlrTy1GZS01Z2NhN1JnY3NLaHVwaXdrMXhQOWN0WVVkQ3BXX2hKY21OeVJRTi1jOTczdEtDbFNJeXBiRXN1U25B?oc=5</link>
       <guid isPermaLink="false">ee6f8fc19438d856</guid>
       <pubDate>Sun, 29 Nov 2026 01:33:00 +0000</pubDate>
+      <category>読売新聞</category>
+    </item>
+    <item>
+      <title>[読売新聞] 猛スピードでＡＩロボ開発する中国、このままだと他国は「下請け」に…日本は「負けられない戦い」へ総力戦</title>
+      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BQk1zREtPZU1LZ3ZIcGxyUS1qOUZadUo4U2ptRXowUzRQeDE1T3B6UUs2TVNlU0pzelI3RlFRMG9kZmNYMkZaellTSGx4amtPXzk4Z0VqbzFPTnc4SGE1RUFfTmk?oc=5</link>
+      <guid isPermaLink="false">1d479a56893f3eb2</guid>
+      <pubDate>Sun, 29 Nov 2026 01:30:00 +0000</pubDate>
       <category>読売新聞</category>
     </item>
     <item>
@@ -153,6 +160,41 @@
       <category>毎日新聞</category>
     </item>
     <item>
+      <title>[毎日新聞] 「劇団ひとりvs西野ファイ〇ナルマッチ」ついに配信決定 ひとりは反対、西野「必ず一人で観てください」</title>
+      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTFBldzFUT3MyMUtZMEFkeHhhOFY0dUpsb1NqVWVDN0V4MXM1X3pvNFEwbTlJRnJ4VVphdnE3WlJZRk9OUkJrSVl2ZlU2b256QVJuZEtUdDY1dndqeTNwTXVqSm5ob2sxZ19w?oc=5</link>
+      <guid isPermaLink="false">13bf24b9693c5875</guid>
+      <pubDate>Sat, 28 Nov 2026 23:00:00 +0000</pubDate>
+      <category>毎日新聞</category>
+    </item>
+    <item>
+      <title>[毎日新聞] ミャンマー軍、結婚式会場や学校を相次ぎ空爆 民間人多数死亡</title>
+      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE16STRXOFVGWTJiQXdrRHhOQV91M2kzTlJtTloxNTNKb1ZtUHJzaDJ4a3owZGJxcTllX2tvWjMwWUU5TmpETVJtOENPVkRORHYwVGkyZTB1VVNNQ1lodmhmSG9ReGxHLXR2?oc=5</link>
+      <guid isPermaLink="false">5c99bf13d17c6d79</guid>
+      <pubDate>Sat, 28 Nov 2026 22:25:52 +0000</pubDate>
+      <category>毎日新聞</category>
+    </item>
+    <item>
+      <title>[毎日新聞] ネタニヤフ氏、野党との大連立容認意向 交代での首相就任に意欲</title>
+      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBeUNtNnlLRXIxMGM1MHJEQjBYYWc0YlpDcVlqOU5WRkl5WUc1Q1VmcDIxcGM1RklVOXZpWU1mMkJOVWVsS3FlN3dtUHlWRnNEUDJ2MXRYVkNMYXpuZVZpZ01IQmp3UlVD?oc=5</link>
+      <guid isPermaLink="false">dd2d01cd049a26a3</guid>
+      <pubDate>Sat, 28 Nov 2026 22:25:33 +0000</pubDate>
+      <category>毎日新聞</category>
+    </item>
+    <item>
+      <title>[毎日新聞] 『VIVANT』新映像にネットざわつく 薫さんに“異変”「怖すぎ」</title>
+      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mVURxSUdrQzhHb2twa08yVC1oT1Q0UnZoWHlyc28zM1Nuc0hwTmJQSGQtMGljaDRjVi1jYXZXNFhxX05jX1BQcDd2VlIzMFRvYUZ6TUpLZDhSSU9hR1dNaUhQRmt1Zl8x?oc=5</link>
+      <guid isPermaLink="false">efb397a53fbe2380</guid>
+      <pubDate>Sat, 28 Nov 2026 22:20:00 +0000</pubDate>
+      <category>毎日新聞</category>
+    </item>
+    <item>
+      <title>[毎日新聞] ナイル便り：エジプトで変わる美の基準 くせ毛を解放する女性たち</title>
+      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvS1NwcVVmcGZTRjhfeXhSUTdPZngzZUVXTDF1akQzUTNyNlQ3OEZtVTZ0QTlvNzg0MXRsY0ZrelVnb2pZRUktNnBBN1Fub2U4Z05jU1BDUm5HQ0VkeTluS25YTm55aDhN?oc=5</link>
+      <guid isPermaLink="false">2aca8dbe6d44a23e</guid>
+      <pubDate>Sat, 28 Nov 2026 22:00:00 +0000</pubDate>
+      <category>毎日新聞</category>
+    </item>
+    <item>
       <title>[毎日新聞] 中国で人気「AI生成の短編ドラマ」大量生産の光と影</title>
       <link>https://news.google.com/rss/articles/CBMif0FVX3lxTE5YYlVRNUc0YUhuYlhCLTlBMjdrTDJ0Sy1GbDlUM0RtYjNSRTd2MkNZY3JkdGREVzRlUVk2THlVZnZGcHFhSXRwUUhrMzJ2eTNWc0s0bTRXWTlLaHZUM0d3NDZJczdZWDRqMnBGZE5Ma3JuamtzVXlJVDVRdGRwVE0?oc=5</link>
       <guid isPermaLink="false">0e1b3b6c246bbec8</guid>
@@ -179,6 +221,13 @@
       <guid isPermaLink="false">3a1a0265b918c686</guid>
       <pubDate>Sat, 28 Nov 2026 21:00:00 +0000</pubDate>
       <category>朝日新聞</category>
+    </item>
+    <item>
+      <title>[毎日新聞] はしか 死者推計、過去最少7．2万人 ワクチン普及で</title>
+      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE50RFZKSFdxS3pUYkcyUmkxZFJ6MG5vY1lpNGtxUWVhZXZrVXF5LWdDT21rcno0eWFBRXR6WDI5ZzZ5eTBfZUdfYlMwQ2p5MnRsbkRPTldIQ1A1MVljWTRGSXJvQUloYkdB?oc=5</link>
+      <guid isPermaLink="false">54d4efd03e54336d</guid>
+      <pubDate>Sat, 28 Nov 2026 20:00:50 +0000</pubDate>
+      <category>毎日新聞</category>
     </item>
     <item>
       <title>[日本経済新聞] 中国の長時間労働、若者に不満のマグマ バズる「双休」「007」</title>
@@ -223,9 +272,9 @@
       <category>読売新聞</category>
     </item>
     <item>
-      <title>[読売新聞] ガザ和平「１年半で進展」…「平和評議会」上級代表 ニコライ・ムラデノフ氏</title>
-      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wX1dLQUw2bG94dUplR2VKVEo5Q1pfUzRQZ0dqMF9RT3UtUWtmYjNfenFQTmhyUHp2d2V6ZWlyVGpVVlQwZThVQzJ0dlM4TDJlakpaeUtxNTlLbFg1d0FmbWFB?oc=5</link>
-      <guid isPermaLink="false">221f17b7c2608892</guid>
+      <title>[読売新聞] ［ワールドビュー］オリーブ摘みが紡ぐ信頼…エルサレム支局長 福島利之</title>
+      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BTWw3QUphNnFTdXRmNDFHZXZSSDFpR3doUFJ1d2hKZVZfYXo5dF9yTGZOVE0zU3RyZS1UM0J0MXJzb0VZeWRiOEJQZ1VWR2pjbGQxUHFDQ0JRMTZHVUgzbmVB?oc=5</link>
+      <guid isPermaLink="false">22491b96888426f2</guid>
       <pubDate>Sat, 28 Nov 2026 20:00:00 +0000</pubDate>
       <category>読売新聞</category>
     </item>
@@ -258,48 +307,6 @@
       <guid isPermaLink="false">e51d2302523eaa8c</guid>
       <pubDate>Sat, 28 Nov 2026 17:09:00 +0000</pubDate>
       <category>読売新聞</category>
-    </item>
-    <item>
-      <title>[毎日新聞] 広島原爆：被爆、母の「地獄」世界へ 核禁会議合わせ 「止まった手」記憶胸に</title>
-      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtN0NJUDNfa29ucFBhczVuZzJKbVUtakNFcGtCVUFKWnlobzlUbHlkVXBpRE91OWpHbVZaOERfeEtSRTVBWUtjT25VV2hMQUtPbFNzWk1IV1VMamdOSGxpMkxickZ2S0I4?oc=5</link>
-      <guid isPermaLink="false">c0dd1fe4d1993236</guid>
-      <pubDate>Sat, 28 Nov 2026 17:01:13 +0000</pubDate>
-      <category>毎日新聞</category>
-    </item>
-    <item>
-      <title>[毎日新聞] 中東情勢：フーシ派非難とサウジ支援強化 メッカ協定会合で一致</title>
-      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HOG5WNmRsQUpKU2NMdWNRT0FKTWpCdTlpbHNWZ3VtWDlHU1dfMTBnX011amZ4NlpRd1NjODdQQ090alpqVjdUa3R0TEUwN1VJbTdLNmlSZU1NVnB3Y3hkWXJyQ05LcTBk?oc=5</link>
-      <guid isPermaLink="false">1f303f593cccbe75</guid>
-      <pubDate>Sat, 28 Nov 2026 17:00:53 +0000</pubDate>
-      <category>毎日新聞</category>
-    </item>
-    <item>
-      <title>[毎日新聞] 「日中が対話しないのは危険」 両国識者が上海で議論</title>
-      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tUGJmRklxbmpuMFFYOGZ5UHNhTzBjcmRWaFRPaDNjLUgtQUtaenBIeUFfTl94U2hzRXJZd3lHckZKMjNPUkw0YVpsOFpjRzB1blN6X05VOXFPbW8zdjJBV3ZqTUZaa2Zt?oc=5</link>
-      <guid isPermaLink="false">8b696fb0f1ed7942</guid>
-      <pubDate>Sat, 28 Nov 2026 17:00:51 +0000</pubDate>
-      <category>毎日新聞</category>
-    </item>
-    <item>
-      <title>[毎日新聞] 米国：米空軍システム、不正侵入の被害 サイバー攻撃</title>
-      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LLXgxdGNaSUdKMlh1MTgxaFBTSlNoc1J3LVByYnFHT19SbExyZ2lmbDBIZVhKMEhlQi1tT3k3dGpGYVNxVEhQX2phLWFRanlBS0wtUUZDS3ZCSjhTTFBKOXFTVkR2SWl5?oc=5</link>
-      <guid isPermaLink="false">0198816a40c76ae5</guid>
-      <pubDate>Sat, 28 Nov 2026 17:00:50 +0000</pubDate>
-      <category>毎日新聞</category>
-    </item>
-    <item>
-      <title>[毎日新聞] ウクライナ侵攻：ウクライナ、黒海停戦提案</title>
-      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1VGNSX1RqN2JUcFVSbHpuMzZiMXkwM1VmNm80YlRGUC1CdW1KeXJLNnM3aGN5VW0wdHR5cnIyZjdWazF3YXJOV0lUdzJPU1lIY2hTZUhSdHV0RmVjNVhwZWpVNUdxVm1n?oc=5</link>
-      <guid isPermaLink="false">121bbf8c15b896ab</guid>
-      <pubDate>Sat, 28 Nov 2026 17:00:49 +0000</pubDate>
-      <category>毎日新聞</category>
-    </item>
-    <item>
-      <title>[毎日新聞] 中国：中国企業に米半導体 輸出禁止、エヌビディア製</title>
-      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ubU9rdXA3cUhoNzdWT2hoT2V1VmZWb3gtZFhQLTlLLUVuZXNzR3lOR2JMYktoUmM0dFJQTjNWQWQ2Rld0ZWx6TEtmUTYtTTM1NUZKQ1BUbEpuNTA0RVA0WU9ScG0tZFNQ?oc=5</link>
-      <guid isPermaLink="false">151a17c5fd07d7bf</guid>
-      <pubDate>Sat, 28 Nov 2026 17:00:45 +0000</pubDate>
-      <category>毎日新聞</category>
     </item>
     <item>
       <title>[日本経済新聞] [FT]中国、「ヤルタ2.0」に祝杯</title>
@@ -358,13 +365,6 @@
       <pubDate>Sat, 28 Nov 2026 12:12:00 +0000</pubDate>
       <category>NHK</category>
       <description>ドイツの連邦議会は2027年の予算案を可決し、このうち防衛関連予算はロシアの脅威に対応するとして軍の特別基金と合わせて日本円で24兆円余りとなり、東西冷戦の終…</description>
-    </item>
-    <item>
-      <title>[朝日新聞] ロシア、2027年の国防費は歳出の35% ウクライナ侵攻後で最大</title>
-      <link>https://www.asahi.com/articles/ASVCX3QDHVCXUHBI00XM.html?ref=rss</link>
-      <guid isPermaLink="false">872233084bd055e4</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
-      <category>朝日新聞</category>
     </item>
   </channel>
 </rss>

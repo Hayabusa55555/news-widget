@@ -1,0 +1,98 @@
+/* =========================================================
+   ビュー切り替えタブ
+   - 狭い画面（スマホ・PC 小窓）：親指で押しやすい画面下部の固定タブバー
+   - 広い画面（720px 以上）：ヘッダー内の横並びタブ
+   ========================================================= */
+
+/* ===== 共通：タブボタン ===== */
+.tabs { display: flex; }
+
+.tab {
+  position: relative;
+  flex: 1 1 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 0;
+  padding: 0;
+  font: inherit;
+  color: var(--text-sub);
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.tab[aria-selected="true"] { color: var(--accent); font-weight: 700; }
+
+.tab__icon { font-size: 1.05rem; line-height: 1; }
+
+.tab__label { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* 件数バッジ */
+.tab__count {
+  min-width: 1.6em;
+  padding: 0 5px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--text-sub);
+  background: var(--surface-sub);
+  border-radius: 999px;
+}
+
+.tab[aria-selected="true"] .tab__count { color: var(--on-accent); background: var(--accent); }
+
+/* ===== 狭い画面：画面下部の固定タブバー ===== */
+@media (max-width: 719px) {
+  body { padding-bottom: calc(var(--tabbar-height) + env(safe-area-inset-bottom)); }
+
+  .tabs {
+    position: fixed;
+    inset: auto 0 0 0;
+    z-index: 20;
+    height: calc(var(--tabbar-height) + env(safe-area-inset-bottom));
+    padding: 0 4px env(safe-area-inset-bottom);
+    background: color-mix(in srgb, var(--surface) 94%, transparent);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid var(--border);
+  }
+
+  /* アイコンを上、ラベルを下に。件数はアイコンの右上に重ねる */
+  .tab { flex-direction: column; gap: 2px; font-size: 0.68rem; }
+
+  .tab__count { position: absolute; top: 5px; left: calc(50% + 6px); }
+
+  /* 選択中のタブの上端に目印の線 */
+  .tab[aria-selected="true"]::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 25%;
+    right: 25%;
+    height: 3px;
+    background: var(--accent);
+    border-radius: 0 0 3px 3px;
+  }
+}
+
+/* ===== 広い画面：ヘッダー内の横並びタブ ===== */
+@media (min-width: 720px) {
+  .tabs {
+    margin-top: 8px;
+    padding: 3px;
+    gap: 3px;
+    background: var(--surface-sub);
+    border-radius: 999px;
+  }
+
+  .tab { min-height: 36px; font-size: 0.875rem; border-radius: 999px; }
+
+  .tab[aria-selected="true"] { background: var(--surface); box-shadow: var(--shadow); }
+
+  @media (hover: hover) {
+    .tab:hover { color: var(--text); }
+  }
+}

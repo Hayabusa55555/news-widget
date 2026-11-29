@@ -26,14 +26,27 @@ GitHub Pages（https://hayabusa55555.github.io/news-widget/）で公開する、
 
 ```
 index.html               一覧画面（HTML 構造のみ）
-style.css                レスポンシブ・ダーク/ライト対応のスタイル
-app.js                   画面ロジックの入口（各モジュールを組み立てる）
+style.css                基本スタイル（配色変数・ヘッダー・検索・ボタン・フッター）
+css/
+  tabs.css               ビュー切り替えタブ（狭い画面は下部固定、広い画面はヘッダー内）
+  cards.css              記事カード・媒体バッジ・タグ・保存ボタン
+  panels.css             Myニュースのキーワード管理・媒体設定ダイアログ
+app.js                   画面ロジックの入口（状態管理と各モジュールの組み立てのみ）
 js/
   data.js                news.json の読み込み
-  storage.js             媒体設定の localStorage 保存/読込
-  filter.js              媒体・キーワードによる絞り込み
+  storage.js             localStorage の読み書き・キー名・媒体設定
+  text.js                文字列の正規化（全角半角・大小文字の統一）
+  dom.js                 DOM 要素作成ヘルパー
+  filter.js              媒体・検索キーワード（AND）による絞り込み
   format.js              日時などの表示整形
-  render.js              一覧・更新日時の描画
+  views.js               4 ビュー（すべて/注目10本/Myニュース/保存済み）の内容組み立て
+  featured.js            注目10本の選定ロジック（複数媒体が報じた話題を優先）
+  keywords.js            Myニュースの登録キーワード管理・照合
+  bookmarks.js           記事の保存（ブックマーク）管理
+  card.js                記事カードの生成
+  render.js              一覧・更新日時・件数の描画
+  tabs.js                ビュー切り替えタブ
+  mynews-panel.js        Myニュースのキーワード管理パネル
   settings.js            媒体設定パネルの描画とイベント
 manifest.json            PWA 設定（ホーム画面に追加）
 icons/                   アプリアイコン
@@ -56,6 +69,11 @@ scripts/
 - フロントエンドはビルド不要の素の ES Modules。外部 CDN・トラッキングは使わない。
 - DOM への挿入は `textContent` を使い、`innerHTML` に外部データを入れない（XSS 対策）。
 - 媒体設定は「無効にした媒体 ID の一覧」を保存する（新しい媒体が増えても初期値 ON になる）。
+- localStorage のキー名は `js/storage.js` の `STORAGE_KEYS` に集約する。
+  保存済み記事は news.json から消えても表示できるよう、表示に必要な項目だけを控える。
+- 検索はすべてのビューに、媒体 ON/OFF は「保存済み」以外のビューに適用する。
+- URL パラメータ：`?view=all|featured|mynews|saved`（初期ビュー）、`?q=キーワード`（初期検索語）。
+- ヘッダーに `backdrop-filter` / `transform` を付けない（下部固定タブバーの位置が崩れるため）。
 
 ## データ形式（news.json）
 

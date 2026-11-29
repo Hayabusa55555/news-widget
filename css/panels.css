@@ -1,0 +1,109 @@
+/* =========================================================
+   Myニュースのキーワード管理パネル・媒体設定ダイアログ
+   ========================================================= */
+
+/* ===== Myニュースのキーワード管理パネル ===== */
+.mynews-panel {
+  margin-bottom: 10px;
+  padding: 10px 12px 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.mynews-panel__title { margin: 0 0 6px; font-size: 0.85rem; font-weight: 700; color: var(--text-sub); }
+
+/* 入力欄 + 追加ボタン（横並び） */
+.keyword-form { display: flex; gap: 6px; }
+
+.keyword-form__input {
+  flex: 1;
+  min-width: 0;
+  min-height: 38px;
+  padding: 6px 12px;
+  font: inherit;
+  font-size: 16px; /* iOS の自動ズーム防止 */
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+}
+
+.keyword-error { margin: 6px 4px 0; font-size: 0.78rem; color: #c0392b; }
+
+/* 登録キーワードのチップ */
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 0; padding: 0; list-style: none; }
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 2px 2px 10px;
+  font-size: 0.82rem;
+  background: var(--accent-soft);
+  border-radius: 999px;
+}
+
+.chip__count {
+  min-width: 1.5em;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-align: center;
+  color: var(--accent);
+}
+
+.chip__remove {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  font-size: 1rem;
+  line-height: 1;
+  color: var(--text-sub);
+  background: none;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+@media (hover: hover) {
+  .chip__remove:hover { color: var(--text); background: var(--surface); }
+}
+
+/* ===== 媒体設定ダイアログ（スマホでは下から出るシート状） ===== */
+.settings {
+  width: min(100%, 420px);
+  max-height: 85vh;
+  margin: auto auto 0;
+  padding: 0;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px 16px 0 0;
+}
+
+.settings::backdrop { background: rgb(0 0 0 / 0.4); }
+
+.settings__form { padding: 16px 16px calc(16px + env(safe-area-inset-bottom)); }
+
+.settings__title { margin: 0 0 8px; font-size: 1rem; }
+
+.settings__list { margin: 0; padding: 0; border: 0; display: grid; gap: 2px; }
+
+.settings__item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.settings__item input { width: 22px; height: 22px; accent-color: var(--accent); }
+
+.settings__actions { display: flex; justify-content: space-between; gap: var(--gap); margin-top: 12px; }
+
+/* ===== 広い画面：ダイアログを中央に ===== */
+@media (min-width: 720px) {
+  .settings { margin: auto; border-radius: 16px; }
+}

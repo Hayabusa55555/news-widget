@@ -1,0 +1,2 @@
+# scripts/fetch_news.py は Python 3.10 以上の標準ライブラリのみで動作します。
+# 追加の依存パッケージはありません（GitHub Actions でも pip install は不要）。

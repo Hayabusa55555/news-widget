@@ -1,0 +1,3 @@
+# 改行コードを LF に統一（Windows 環境と GitHub Actions の差分ノイズ防止）
+* text=auto eol=lf
+*.png binary

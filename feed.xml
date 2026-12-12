@@ -5,365 +5,366 @@
     <link>https://hayabusa55555.github.io/news-widget/</link>
     <description>日経・NHK・朝日・毎日・読売の国際・経済ニュースの見出し一覧</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 20:24:32 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:42:58 +0900</lastBuildDate>
     <atom:link href="https://hayabusa55555.github.io/news-widget/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[NHK] 【随時更新】ロシア ウクライナに軍事侵攻（12月11日の動き）</title>
-      <link>https://news.web.nhk/newsweb/na/nd-20261111de74038</link>
-      <guid isPermaLink="false">6b457121785b4329</guid>
-      <pubDate>Fri, 11 Dec 2026 11:11:48 +0000</pubDate>
+      <title>[朝日新聞] 韓国の美容医療サイト、日本の利用者情報42万人分が流出 施術歴も</title>
+      <link>https://www.asahi.com/articles/ASVDD3JTFVDDUTIL00TM.html?ref=rss</link>
+      <guid isPermaLink="false">8564b26d0d2dbaf8</guid>
+      <pubDate>Sat, 12 Dec 2026 11:10:23 +0000</pubDate>
+      <category>朝日新聞</category>
+    </item>
+    <item>
+      <title>[朝日新聞] マレーシアの一帯一路鉄道、旅客で先行開通 マラッカ迂回機能に期待</title>
+      <link>https://www.asahi.com/articles/ASVDD3D3FVDDUHBI01YM.html?ref=rss</link>
+      <guid isPermaLink="false">f94b0ad2164a6f88</guid>
+      <pubDate>Sat, 12 Dec 2026 10:50:00 +0000</pubDate>
+      <category>朝日新聞</category>
+    </item>
+    <item>
+      <title>[毎日新聞] フィギュアテキスト速報 グランプリファイナル2026・ペアフリー</title>
+      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aNVhkOXVnUjcxeWNUR3AxSm1vZW5BMmtfRWlJcFhJWkRjd1RfZF82RFhzbTIzVkFqbUFaeUxFbDM3cjhtUHVVTnptanpFbXlZUTJSLTJLNnZlZlpCRElVcFc1NlFKR1B1?oc=5</link>
+      <guid isPermaLink="false">e54758f6e036f5aa</guid>
+      <pubDate>Sat, 12 Dec 2026 10:45:16 +0000</pubDate>
+      <category>毎日新聞</category>
+    </item>
+    <item>
+      <title>[NHK] 国連事務総長の後任が決まらない いったいなぜ？</title>
+      <link>https://news.web.nhk/newsweb/na/nd-20261212de90526</link>
+      <guid isPermaLink="false">5e7cd22bcca18d77</guid>
+      <pubDate>Sat, 12 Dec 2026 10:24:00 +0000</pubDate>
+      <category>NHK</category>
+      <description>国連のグテーレス事務総長の任期満了まで残り1か月を切るなか、安全保障理事会では後任を選ぶための投票が、延期される状況が続いています。 背景には何があるのか。そ…</description>
+    </item>
+    <item>
+      <title>[NHK] セルビア 防衛産業工場で大規模な爆発 死傷者多数か</title>
+      <link>https://news.web.nhk/newsweb/na/nd-20261212de90673</link>
+      <guid isPermaLink="false">f9a08ef3ebc12b19</guid>
+      <pubDate>Sat, 12 Dec 2026 10:18:30 +0000</pubDate>
+      <category>NHK</category>
+      <description>ヨーロッパ南東部のセルビアにある防衛産業の工場で大規模な爆発が起き、地元メディアは死者のほか、およそ700人のけが人が出ていると伝えています。</description>
+    </item>
+    <item>
+      <title>[読売新聞] 全日空、システム不具合で会員サービスを停止…航空券のオンライン予約や変更できず</title>
+      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Rdko1Sk9yUGJWS0FmM1FlQTZsRzY1anZXMU9RUURIcGZFSmNuRngzMlZWSVdmaXpoak1MVGh2Ylk2Z2szN0t0WW04R1pqTmJBWXJaeFFvVVJ6c0tVU1A5VXRxcGc?oc=5</link>
+      <guid isPermaLink="false">712c304572b38d54</guid>
+      <pubDate>Sat, 12 Dec 2026 10:15:00 +0000</pubDate>
+      <category>読売新聞</category>
+    </item>
+    <item>
+      <title>[読売新聞] セルビア・ベオグラード郊外の軍事・化学製品工場で爆発、７００人負傷…大量の爆薬を保管</title>
+      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTWk1JaG1xX3hSazNyajNsZnRlTjdoRVplTExnYXZJUkNfX2RaQUtyUnR0M3U4Z0NTT1RiSzdrM0ozRnB5ekNSbjY4WUU1ZHNzaG1QSjRUTGpzb2czVWhIaEpn?oc=5</link>
+      <guid isPermaLink="false">eb9b9aa0dd75c945</guid>
+      <pubDate>Sat, 12 Dec 2026 10:10:00 +0000</pubDate>
+      <category>読売新聞</category>
+    </item>
+    <item>
+      <title>[読売新聞] 米ミルウォーキーのモスク駐車場で銃撃、１人死亡…容疑者はインターネットでライブ配信か</title>
+      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5TnRGUERQWFhIT3dFUnVQZXZUREJPNFVCOVNwV2dseXExSFFWM0lmWDJCU0t1QVAyWE1wYWpqU2xrWndxYVNqbDNpdDRtc09jNWVEaHhEcUhueWZucGNJb1BB?oc=5</link>
+      <guid isPermaLink="false">ee673a6a0783f3e1</guid>
+      <pubDate>Sat, 12 Dec 2026 09:59:00 +0000</pubDate>
+      <category>読売新聞</category>
+    </item>
+    <item>
+      <title>[読売新聞] ６か国の入管システムに欠陥、マクロン氏やヘンリー王子夫妻など数百万人の個人情報が一時閲覧可能に</title>
+      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aaVRvQ2ExU2xfUTZmOGZpeEVSOWdmaVV0eThQR1FHeVEyVUJwaWp5M1lsb2FCbzZrLW1HOFdBRm9PZGhuV2c3QUdCSmxQY2VGT0pvcG5adVdmWmVjSUVFNWFn?oc=5</link>
+      <guid isPermaLink="false">9dd99a4fb81cc8d0</guid>
+      <pubDate>Sat, 12 Dec 2026 09:45:00 +0000</pubDate>
+      <category>読売新聞</category>
+    </item>
+    <item>
+      <title>[日本経済新聞] ワクチン開発・製造に5年で最大410億円、厚労省 国際基金に拠出へ</title>
+      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ia1dtd05wdkpNRFJobHVhc1ZxTHp4Y3FiU1BZalJsT204YTU3X3E5RWhqR2RSdXQ0QWd1MG9KOVVialR4ZklUbERKZVNFX0J1WnJjRHQ3amN2NmJUMjd1OWtxVVpMdnljZ3lZRg?oc=5</link>
+      <guid isPermaLink="false">7c0112d3951a3660</guid>
+      <pubDate>Sat, 12 Dec 2026 09:24:55 +0000</pubDate>
+      <category>日本経済新聞</category>
+    </item>
+    <item>
+      <title>[毎日新聞] 「防衛費のGDP比5％、35年までに」 米国防総省が要求</title>
+      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OZkNYS1kwdjJQRnpjVTZIQzExdHVfSEpWdkg4QVQxTTBsR3V6b2FVZE5reERUZWVuYXJycUtfWG42RmdBYUVvWjJBaTZBanpLVXEyZWNJb3o0WGV2TlVONDNCOHFrVlJk?oc=5</link>
+      <guid isPermaLink="false">049de8b0d424ba83</guid>
+      <pubDate>Sat, 12 Dec 2026 09:11:14 +0000</pubDate>
+      <category>毎日新聞</category>
+    </item>
+    <item>
+      <title>[日本経済新聞] 軟調の米国株、景気減速シナリオ意識 「2018年型株安」市場身構え</title>
+      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ha3RaVHAzck9ybXY1cE56RGhONUZZaEs4a0ZfSURRZV9KUzZWOUdNOEsydjdCeEV0UlA3dk42UGh0WnFhWkthZE5NUU1fMm44STRtWjhwWlhhZXpDVzFUOVBCQWxXRjVTUTd4Uw?oc=5</link>
+      <guid isPermaLink="false">3889fc22db880d70</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+      <category>日本経済新聞</category>
+    </item>
+    <item>
+      <title>[読売新聞] Ｇ２０サミットの顔ぶれににじみ出る「トランプ氏が重視する課題」…加盟国の南アフリカは招かれず</title>
+      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VeUs5UWFyVnUtMmxuYmxRU19VcE9mYjJvSnpReEpYT3hYMkJtby02LTJrQzZsX25wRDFfMWVUc2xoN19RNU5zNzR0SmxpMU03Vzd0bXNFRFVoVjJDZ3hDNkx3?oc=5</link>
+      <guid isPermaLink="false">b8c01bee83722f64</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+      <category>読売新聞</category>
+    </item>
+    <item>
+      <title>[読売新聞] 米国が拘束のロシア国営テレビ特派員解放か…プーチン氏、電話会談で「トランプ氏から伝えられた」</title>
+      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QcmxiQWVlUjFWZXVad0k2M0JuTG1JWnNVU3h4M3V4M0pTWW5CY1hId1BEeW5lSGNtZ2dsZnhjVFcxWjVlQms0MUc3dHF3ZFR2c2ttYl9NdmtfaWNTdXZJMWZR?oc=5</link>
+      <guid isPermaLink="false">509dfd010ba51f38</guid>
+      <pubDate>Sat, 12 Dec 2026 08:56:00 +0000</pubDate>
+      <category>読売新聞</category>
+    </item>
+    <item>
+      <title>[毎日新聞] 「パワフルな女性」首位の高市氏 トップ3の欧州首脳と会談調整</title>
+      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xSHdDTG9laWZuVzRvT2pRLV9JNDI0d0d0OGNVTlpYSHBySTMwWGR5TEtlTlVpZlVqdl9vTy1qVzk4NkZyRUt4TlhFQ0pVS29fUERHZWFwSzZlakRmdVZXb1laQ1NySWxO?oc=5</link>
+      <guid isPermaLink="false">c56d54ef94ae332f</guid>
+      <pubDate>Sat, 12 Dec 2026 08:12:09 +0000</pubDate>
+      <category>毎日新聞</category>
+    </item>
+    <item>
+      <title>[毎日新聞] 『クレしん』映画新作の舞台は魔法の世界 カスカベ防衛隊の冒険描く 2027年夏に公開</title>
+      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSSzFGNXdsWFlMWm1XLVNsaHFSQzJhUjJLNWlYYlFndEpVZGxwaWlzemhmUHZIS0JFRmNzWWFBVk9xcDFQMVd3Rm1tcm9lbGJHYVZDRGhMdW5kTzhOQVlRN0xKSnpqd0Zr?oc=5</link>
+      <guid isPermaLink="false">1106bbcdf3f30ad4</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+      <category>毎日新聞</category>
+    </item>
+    <item>
+      <title>[NHK] 米議会上院 新たなつなぎ予算可決 政府機関の一部閉鎖回避へ</title>
+      <link>https://news.web.nhk/newsweb/na/nd-20261212de90612</link>
+      <guid isPermaLink="false">d766c13424ed3c7f</guid>
+      <pubDate>Sat, 12 Dec 2026 07:46:00 +0000</pubDate>
+      <category>NHK</category>
+      <description>アメリカで連邦政府の当面の資金を確保する新たな「つなぎ予算案」が議会上院で可決され、政府機関の一部が閉鎖される事態は回避される見通しとなりました。</description>
+    </item>
+    <item>
+      <title>[毎日新聞] フィギュアテキスト速報 グランプリファイナル2026・女子フリー</title>
+      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HS1J4c2xrbFZHTHk3YTJuT2QzNldleDdWbHp5Yk1CUEI2amU3dzhONE8tazFOUHp1dkRUdGh2TWFNYWN5dU5DZnJuN1JEc1AzYjRKZlVsN0lJb3NPdFJoZnBQMEhoQkVM?oc=5</link>
+      <guid isPermaLink="false">a9ed549dd30ff131</guid>
+      <pubDate>Sat, 12 Dec 2026 07:28:39 +0000</pubDate>
+      <category>毎日新聞</category>
+    </item>
+    <item>
+      <title>[読売新聞] 西九州新幹線を増便へ、ＪＲ九州が来年３月にダイヤ改正…博多駅着の在来線も１日あたり約１０本増</title>
+      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE45VVZyX1h5YkstMTZYM1FIRDRlTDBHZ0N6NEpIQ0w1NWRScXNOYVdwRW5RWVVGRUhlUjk4UDB2MUVTOWMtUWw5TVIxZlk1VUtjUjBsbWp3YXBFWFd2SEV1aXpwR0U?oc=5</link>
+      <guid isPermaLink="false">04a1e8158e68ecfc</guid>
+      <pubDate>Sat, 12 Dec 2026 07:19:00 +0000</pubDate>
+      <category>読売新聞</category>
+    </item>
+    <item>
+      <title>[朝日新聞] ワクチン開発に410億円 政府、国際組織に拠出 国内への投資狙い</title>
+      <link>https://www.asahi.com/articles/ASVDC35WZVDCUTFL00RM.html?ref=rss</link>
+      <guid isPermaLink="false">b8cba7e7f442a2ae</guid>
+      <pubDate>Sat, 12 Dec 2026 07:17:35 +0000</pubDate>
+      <category>朝日新聞</category>
+    </item>
+    <item>
+      <title>[読売新聞] 大阪・道頓堀「グリコ」看板、色鮮やかな背景に白いランナーの特別幕…来年２月まで</title>
+      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE96bXVXTW02WDN4Y3lqMjVYVUJhR3RwRmpHZ3JZaGxEdEZ4c0FuYnh5cXJkOWpOYUc3b2VfQ25CUUdWakNkOWxERnFXTHFiaGQybXB1ZVdTTlp4UDZjd0pPczhSQmw?oc=5</link>
+      <guid isPermaLink="false">9d3db2390aacecbd</guid>
+      <pubDate>Sat, 12 Dec 2026 07:15:00 +0000</pubDate>
+      <category>読売新聞</category>
+    </item>
+    <item>
+      <title>[読売新聞] 米主要メディア、パンチくん急死を相次いで報道…「カリスマ的なサル」「人々に希望与えた」</title>
+      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tbmlpSnU5UWQwbURoX0dLV3pNZGZCOVJsd1hFTnBGSWpkVkpxSW5fUGV6cjltUGpJTmFRTVRnRi12ZG9JUzBSRjFpanR1RHZUVmdWRTFMNkExWWQtS253ZTBn?oc=5</link>
+      <guid isPermaLink="false">5621d9ec7940d4db</guid>
+      <pubDate>Sat, 12 Dec 2026 07:03:00 +0000</pubDate>
+      <category>読売新聞</category>
+    </item>
+    <item>
+      <title>[NHK] 米国防総省当局者“日本が安全保障環境を現実的に”防衛費巡り</title>
+      <link>https://news.web.nhk/newsweb/na/nd-20261212de90581</link>
+      <guid isPermaLink="false">366ae14771fd193d</guid>
+      <pubDate>Sat, 12 Dec 2026 06:14:00 +0000</pubDate>
+      <category>NHK</category>
+      <description>高市総理大臣が来年度からの5年間の防衛費に関する方針を表明したことについて、アメリカ国防総省の当局者は「日本が安全保障環境を現実的に捉えていると示すことを期待…</description>
+    </item>
+    <item>
+      <title>[毎日新聞] 愛犬を亡くして実体験したペットロス 読者に聞いた乗り越え方</title>
+      <link>https://news.google.com/rss/articles/CBMif0FVX3lxTE9nb0J3WGlIU2dSX1c0b1lKaF9SLXdSZ2o4ZXNMdTVSdGpERzdTQ2FjS215WEw0bHY2SXYtcmdLYjZUeDVya2NabjFCOUNWVTIzMXFWWnY4c3Y3VjFjTzYyZTFNNkoyeWNFNXN3YS14SDBsdmZoNWJKZ1BYSEI4NDA?oc=5</link>
+      <guid isPermaLink="false">5484c1d712256641</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+      <category>毎日新聞</category>
+    </item>
+    <item>
+      <title>[読売新聞] 三井住友ＦＧとアマゾン、ポイント事業で提携へ…「Ｖ」で買い物・クレカ利用で還元率上乗せ</title>
+      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyRENRa2NHR3FoSlFmTkNiSnp3RklNcFpXbHUxTzFpQ2YzREQ2NjJ4dmdoODhPUXk1WktyeDZqa0lqZkJ1Z0l5MVY3RFY1blpuaDhaajgwSFJJRDdaMTN1d3Q4Q1Y?oc=5</link>
+      <guid isPermaLink="false">419d76099c687e32</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+      <category>読売新聞</category>
+    </item>
+    <item>
+      <title>[NHK] 米イスラム施設銃撃で1人死亡 ヘイトクライムの可能性も</title>
+      <link>https://news.web.nhk/newsweb/na/nd-20261212de90560</link>
+      <guid isPermaLink="false">293eb42da17db9b9</guid>
+      <pubDate>Sat, 12 Dec 2026 05:02:17 +0000</pubDate>
+      <category>NHK</category>
+      <description>アメリカ中西部ウィスコンシン州のイスラム教施設で銃撃事件があり1人が死亡、1人がけがをしました。19歳の容疑者も死亡し、警察はヘイトクライムの可能性があるとみ…</description>
+    </item>
+    <item>
+      <title>[読売新聞] 「このままだと日本のＡＩ開発企業は全滅」最悪のシナリオ回避へライバルと組んだＰＦＮ…岡野原大輔社長「十分勝機ある」</title>
+      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE9abE9wVWt2MDJJTkY4WW9LLVZzclZwdVllRWotZU9maXVDajZ0VjFfNGhJdlp1WlA0S3UxS001RGxfQjVWWGM0NW1hajJaZmtpaEx6Q2FPZk1kVHFDYTU4SDlPREU?oc=5</link>
+      <guid isPermaLink="false">9c54de39a2369e33</guid>
+      <pubDate>Sat, 12 Dec 2026 05:00:00 +0000</pubDate>
+      <category>読売新聞</category>
+    </item>
+    <item>
+      <title>[読売新聞] 全日本空輸の「ポケモンジェット 青」運航開始、初便がポケモン空港に到着…ピカチュウなど祝う</title>
+      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLZEdnRmdmYnowQWFiQktBTnAyYUpGRksxMXlTUVd6SzhON1djNVZKT2Z6ZGNtMUVtV0EwdXoxLWZLMExyZjhYc3dPMlQxMENLSXB6RmhIR3Q4MkMzRGxNVnRQSGI?oc=5</link>
+      <guid isPermaLink="false">3dd44529ee953c65</guid>
+      <pubDate>Sat, 12 Dec 2026 04:40:00 +0000</pubDate>
+      <category>読売新聞</category>
+    </item>
+    <item>
+      <title>[朝日新聞] 米政府閉鎖は回避へ つなぎ予算可決、攻防は民主多数の新議会に</title>
+      <link>https://www.asahi.com/articles/ASVDD15F4VDDSFVU08RM.html?ref=rss</link>
+      <guid isPermaLink="false">6b751afb9076efa9</guid>
+      <pubDate>Sat, 12 Dec 2026 04:07:45 +0000</pubDate>
+      <category>朝日新聞</category>
+    </item>
+    <item>
+      <title>[毎日新聞] NY原油急落、一時75ドル台 中東情勢巡り4カ月ぶり安値</title>
+      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2SkJsN1JwUVFBZmZuZF9ndGt6bW52bW9Za0JYUVlQMDI3MzVfY1hoWXY1cmp5UlRTd203NmJULWQ4MExwNF93dXk3eWlxMmo5NmlyTUZFN0FyZzlCa1h1M2l1UXlQSVMz?oc=5</link>
+      <guid isPermaLink="false">429f0230f5e29962</guid>
+      <pubDate>Sat, 12 Dec 2026 04:07:21 +0000</pubDate>
+      <category>毎日新聞</category>
+    </item>
+    <item>
+      <title>[日本経済新聞] 日本の安保費「GDP比5%に」、米が改めて要求 防衛投資拡大に期待</title>
+      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTE5VSnZ6dHlHd0EzYjFmelU0YUNPZmk2OUU3SzZ6eWVPdEZPZ0NhSjM2MjBreXNubkRWczdVTy0wdVlNcFJTdnVOb29iYkd6bWZhZDF2SVY0aS1aVmZxanlaN0czNWd1dXd0Qm0xVA?oc=5</link>
+      <guid isPermaLink="false">47b5776da061936e</guid>
+      <pubDate>Sat, 12 Dec 2026 03:03:26 +0000</pubDate>
+      <category>日本経済新聞</category>
+    </item>
+    <item>
+      <title>[朝日新聞] 生成AI学習に本使うなら「定価の30倍」 韓国出版界が権利保護へ</title>
+      <link>https://www.asahi.com/articles/ASVDD0DJ1VDDUHBI02RM.html?ref=rss</link>
+      <guid isPermaLink="false">309c1dbe96fef7fe</guid>
+      <pubDate>Sat, 12 Dec 2026 03:00:00 +0000</pubDate>
+      <category>朝日新聞</category>
+    </item>
+    <item>
+      <title>[日本経済新聞] JT、紙巻きたばこ大国の米国に活路 巨額買収で地政学リスク分散</title>
+      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTFB6UEFDeVRZek5xU3NsRXVtZW1kRlVNS25ydGVMZWlyMFpiLTdjNE9Lb1JWWXkxMFJ0WU9VQXp5ZmpNNmxUdnZFaHJOT1JObkNvemdJZHF6amNzcWxJQnhEWkNsODVlaVBGMjdmNg?oc=5</link>
+      <guid isPermaLink="false">96a3b10c82ef46ab</guid>
+      <pubDate>Sat, 12 Dec 2026 02:30:00 +0000</pubDate>
+      <category>日本経済新聞</category>
+    </item>
+    <item>
+      <title>[朝日新聞] 防衛費増額は「半分失敗」、米専門家の見方 トランプ氏はどう反応?</title>
+      <link>https://www.asahi.com/articles/ASVDD0BJ8VDDUHBI002M.html?ref=rss</link>
+      <guid isPermaLink="false">645f5a953c0100a0</guid>
+      <pubDate>Sat, 12 Dec 2026 02:30:00 +0000</pubDate>
+      <category>朝日新聞</category>
+    </item>
+    <item>
+      <title>[日本経済新聞] グレン・S・フクシマ氏「中国はバンス氏を応援？」 2028年米大統領選</title>
+      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTE5xSEdnREVvaHphbFVSLUg2ZUJoV1pNanVXY2ZZX21QVEMtaGFGbzVOU0duSTBhekpMaTItZTY3VnRFcG9FTllOend5cmN5aHNkVFoyeXFsNURQNzFKSDJQN2xUU19EdWlTYy1TNA?oc=5</link>
+      <guid isPermaLink="false">dd67fd54aa2415d9</guid>
+      <pubDate>Sat, 12 Dec 2026 02:00:00 +0000</pubDate>
+      <category>日本経済新聞</category>
+    </item>
+    <item>
+      <title>[朝日新聞] 「報道の自由度」一気に36ランク上昇 独裁国家は生まれ変われるか</title>
+      <link>https://www.asahi.com/articles/ASVD92Q5SVD9UHBI046M.html?ref=rss</link>
+      <guid isPermaLink="false">ae6b07fdcf7c11ad</guid>
+      <pubDate>Sat, 12 Dec 2026 02:00:00 +0000</pubDate>
+      <category>朝日新聞</category>
+    </item>
+    <item>
+      <title>[朝日新聞] 「チンチャ」「ミアネ」 日韓の言葉交ぜて会話、ハンボノが若者魅了</title>
+      <link>https://www.asahi.com/articles/ASVDB5211VDBUHBI02VM.html?ref=rss</link>
+      <guid isPermaLink="false">f20b46e66d2a79f9</guid>
+      <pubDate>Sat, 12 Dec 2026 02:00:00 +0000</pubDate>
+      <category>朝日新聞</category>
+    </item>
+    <item>
+      <title>[毎日新聞] プーチン氏とトランプ氏が電話 年末年始のウクライナ休戦で一致</title>
+      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE45X2pNMnk0NnZjckl4N2NLN3ZfWmdBb2g3aWxadmdKWXUteE5qbnE1ZWFIZHB5cWsybFN0VXFKb2dTTzZNd08tYzBFeG5QSW9TdkFweGlBWW00RmFZT2Q3Q1lwcnRBZmpK?oc=5</link>
+      <guid isPermaLink="false">20971cb35511b7bb</guid>
+      <pubDate>Sat, 12 Dec 2026 01:34:51 +0000</pubDate>
+      <category>毎日新聞</category>
+    </item>
+    <item>
+      <title>[朝日新聞] キーウの日本大使館近くで車両炎上、4人死亡 当局「ロシアのテロ」</title>
+      <link>https://www.asahi.com/articles/ASVDC4GM6VDCSFVU2P2M.html?ref=rss</link>
+      <guid isPermaLink="false">df452dd5201a1660</guid>
+      <pubDate>Sat, 12 Dec 2026 01:27:28 +0000</pubDate>
+      <category>朝日新聞</category>
+    </item>
+    <item>
+      <title>[朝日新聞] 「何百万人に希望」 ニホンザルの「パンチ」、海外からも悼む声続々</title>
+      <link>https://www.asahi.com/articles/ASVDD0C82VDDUHBI00GM.html?ref=rss</link>
+      <guid isPermaLink="false">ea6c8e0246d030a4</guid>
+      <pubDate>Sat, 12 Dec 2026 01:23:36 +0000</pubDate>
+      <category>朝日新聞</category>
+    </item>
+    <item>
+      <title>[朝日新聞] 新たな勢い得た核禁条約、「対話の鍵」はここに 中満さんが振り返る</title>
+      <link>https://www.asahi.com/articles/ASVDB0BM5VDBUHBI00TM.html?ref=rss</link>
+      <guid isPermaLink="false">90cdd951b8e06b8c</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>朝日新聞</category>
+    </item>
+    <item>
+      <title>[朝日新聞] 行方不明のマレーシア機、民間主導で再捜索 「最大の謎」解明なるか</title>
+      <link>https://www.asahi.com/articles/ASVDC2F8FVDCUHBI01MM.html?ref=rss</link>
+      <guid isPermaLink="false">cc0c97ff1458aeb3</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>朝日新聞</category>
+    </item>
+    <item>
+      <title>[毎日新聞] “世界初”人工繁殖＆技術発表＆月面プロジェクト…『情熱大陸』で密着取材 2日連続放送</title>
+      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGcWtLMlVITUI4RkU5UGQtdHhCTHE2RlM4ZS1FblhnSDBvR21fN1dqbENsblJtbVhkcVlocnJzQjhDYlZRTzl6Yi1EcTFnQmJDYmNlaVhqeUFObDN1aUt0Y2doUDEzdXo0?oc=5</link>
+      <guid isPermaLink="false">c46eb5398dc632d2</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>毎日新聞</category>
+    </item>
+    <item>
+      <title>[NHK] WTI原油先物1バレル75ドル台 約4か月ぶり水準に下落</title>
+      <link>https://news.web.nhk/newsweb/na/nd-20261212de90513</link>
+      <guid isPermaLink="false">cafa378309d2fa6b</guid>
+      <pubDate>Fri, 11 Dec 2026 23:21:00 +0000</pubDate>
+      <category>NHK</category>
+      <description>11日のニューヨーク原油市場では、イスラエルのネタニヤフ政権が退陣し、中東情勢の緊張が緩和するという見方などから、国際的な取り引きの指標となるWTIの先物価格…</description>
+    </item>
+    <item>
+      <title>[NHK] 【随時更新】ロシア ウクライナに軍事侵攻（12月12日の動き）</title>
+      <link>https://news.web.nhk/newsweb/na/nd-20261111de74040</link>
+      <guid isPermaLink="false">da8ff88cbb65f57e</guid>
+      <pubDate>Fri, 11 Dec 2026 23:11:31 +0000</pubDate>
       <category>NHK</category>
       <description>ロシアによるウクライナに対する軍事侵攻が続いています。 ウクライナの各地でロシア軍とウクライナ軍が戦闘を続けています。戦闘の状況や関係各国の外交など、ウクライ…</description>
     </item>
     <item>
-      <title>[朝日新聞] 「虐殺者が敗北」「関係改善に期待」イスラエル政権交代、各国が反応</title>
-      <link>https://www.asahi.com/articles/ASVDC3F5KVDCUHBI01TM.html?ref=rss</link>
-      <guid isPermaLink="false">d5021b0d1ade125a</guid>
-      <pubDate>Fri, 11 Dec 2026 10:40:00 +0000</pubDate>
-      <category>朝日新聞</category>
+      <title>[毎日新聞] スマホの世界は監獄と同じ 哲学者フーコー、現代への投げかけ</title>
+      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hSnB0M040Z2dqWVlVTDlxbjlUbEZQbDdSMDVCbUpjUkpFd1dBc2tCLU9UWkNjY3c5Y2wzSkdfSmxKZmlwV1VJeE9YS1BVZ1JaYmpObDNHTmRKUFdUbkRlckRsMGlXRFZO?oc=5</link>
+      <guid isPermaLink="false">f5340fa48a6d9c24</guid>
+      <pubDate>Fri, 11 Dec 2026 23:00:00 +0000</pubDate>
+      <category>毎日新聞</category>
     </item>
     <item>
-      <title>[朝日新聞] 「現実主義」のイスラエル新首相、外交手段も活用か 東京大・鈴木氏</title>
-      <link>https://www.asahi.com/articles/ASVDC3FSDVDCUHBI01SM.html?ref=rss</link>
-      <guid isPermaLink="false">26fe296f55ada9af</guid>
-      <pubDate>Fri, 11 Dec 2026 10:40:00 +0000</pubDate>
-      <category>朝日新聞</category>
+      <title>[日本経済新聞] 中国が支える半導体産業、AI関連製品の輸出が急拡大 ベトナム、高成長の原動力に</title>
+      <link>https://news.google.com/rss/articles/CBMihgFBVV95cUxOR0VlZHhKd1cwM3pobGUwSTRicElodm10N1ZwWkJ5UDFnYTU2emJWTkgzTmhwX1BwQWpVQ3I5TFVoNUVLQVZmYm5fQnpLTmoxYmF3MlI1VWMyM2JEckc1azJPUnZZcUU5TmtrLTRZYTdQbjBVT3FTT0FhdnJGQlhUbGZsYmMzUQ?oc=5</link>
+      <guid isPermaLink="false">61290bbd29f06bce</guid>
+      <pubDate>Fri, 11 Dec 2026 22:57:49 +0000</pubDate>
+      <category>日本経済新聞</category>
     </item>
     <item>
-      <title>[NHK] イスラエル新政権始動 連立拡大し政権運営安定できるか</title>
-      <link>https://news.web.nhk/newsweb/na/nd-20261211de90393</link>
-      <guid isPermaLink="false">71c7e4c6c42998a2</guid>
-      <pubDate>Fri, 11 Dec 2026 10:19:00 +0000</pubDate>
+      <title>[NHK] 韓国美容医療アプリ 日本の利用者約42万人分の個人情報流出</title>
+      <link>https://news.web.nhk/newsweb/na/nd-20261212de90512</link>
+      <guid isPermaLink="false">9a3311884176ec8f</guid>
+      <pubDate>Fri, 11 Dec 2026 22:52:00 +0000</pubDate>
       <category>NHK</category>
-      <description>イスラエルのアイゼンコット新首相は11日、初めての閣議を開きました。パレスチナのガザ地区をめぐる和平計画の実施などに取り組む姿勢を強調していますが、議会で過半…</description>
+      <description>日本でも人気がある韓国の美容医療アプリ「カンナムオンニ」を運営する会社は、日本の利用者、およそ42万人分の個人情報の流出が新たに確認されたと発表しました。</description>
     </item>
     <item>
-      <title>[NHK] 中国 習主席がG20出席へ 米中首脳会談の見通し</title>
-      <link>https://news.web.nhk/newsweb/na/nd-20261211de90395</link>
-      <guid isPermaLink="false">69c7c958877b08c7</guid>
-      <pubDate>Fri, 11 Dec 2026 10:17:39 +0000</pubDate>
+      <title>[NHK] 米ロ首脳 ウクライナでの一時停戦で合意 年末年始など</title>
+      <link>https://news.web.nhk/newsweb/na/nd-20261212de90508</link>
+      <guid isPermaLink="false">97d8bbf0dca6e481</guid>
+      <pubDate>Fri, 11 Dec 2026 22:14:13 +0000</pubDate>
       <category>NHK</category>
-      <description>中国外務省は、習近平国家主席が来週アメリカで開かれるG20＝主要20か国の首脳会議に出席すると発表しました。これに合わせてトランプ大統領とことし4回目となる首…</description>
+      <description>アメリカのトランプ大統領はロシアのプーチン大統領と電話で会談し、ロシアが軍事侵攻を続けるウクライナをめぐり、年末年始とロシア正教のクリスマスにあわせて、プーチ…</description>
     </item>
     <item>
-      <title>[日本経済新聞] 中国、27年経済安定へ雇用に配慮 習氏4期目視野に不満かわす</title>
-      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTFBKblNUZDhnVE1UZS1nejJWbUp2M1g0c2RjMFN6LTVnZklJa3hvMk5Vd2JfSDhtcGdrNUwzQjltZnJWSTVJeGtweWFpSkpzSGRISTlsM3g5N041SEpFNjN2ZTBuTTZKUXNmak5jYQ?oc=5</link>
-      <guid isPermaLink="false">4b830e18923c1f3b</guid>
-      <pubDate>Fri, 11 Dec 2026 10:03:28 +0000</pubDate>
+      <title>[日本経済新聞] 米国株、ダウ続落し154ドル安 半導体株高もディフェンシブ株の一部に売り ナスダックは反発</title>
+      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTFA4emFTVERoUmlmekVHRmg2LVUzb0Zxb1RXYWxndEIxVWdRNWtoUWh6Vnd1azNaeC1UMW5VVFRVQURsZkY5WERqSDc2d1BvMFViY2lyNjN5a2tuNnVJNlJNc3dXbzVTdkUzdlV0aA?oc=5</link>
+      <guid isPermaLink="false">ec2ef8fb759b03dd</guid>
+      <pubDate>Fri, 11 Dec 2026 21:35:39 +0000</pubDate>
       <category>日本経済新聞</category>
-    </item>
-    <item>
-      <title>[読売新聞] 「２９卒」から就活解禁３か月前倒しへ…３年生の春休みに合わせ学業と両立</title>
-      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHX1ZZZDRQY3NYLWJ0REJKTnpSZ2t1SldOdnlXRWo3aVVNbjBZMGxnUXFCbjhQZjVLZEo0UkJ5d0N6aEpNTW1iSGdKR2JORFVxZnBkamhxSEROOWtPVmw0a1hnd0k?oc=5</link>
-      <guid isPermaLink="false">ecf9249dbe91f7d4</guid>
-      <pubDate>Fri, 11 Dec 2026 09:54:00 +0000</pubDate>
-      <category>読売新聞</category>
-    </item>
-    <item>
-      <title>[NHK] 入管収容中のウィシュマさん死亡 国に賠償命じる 名古屋地裁</title>
-      <link>https://news.web.nhk/newsweb/na/nd-20261211de90133</link>
-      <guid isPermaLink="false">0a3a1b52ff4efbe6</guid>
-      <pubDate>Fri, 11 Dec 2026 09:49:00 +0000</pubDate>
-      <category>NHK</category>
-      <description>5年前、名古屋市の入管施設で収容中に体調不良を訴えて亡くなったスリランカ人女性の遺族が国を訴えた裁判で、名古屋地方裁判所は、国の対応の違法性を認め、2600万…</description>
-    </item>
-    <item>
-      <title>[日本経済新聞] 米OpenAI、中国に現地法人設立 専用端末の供給網管理</title>
-      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTFBWUVRoQlIxeWJfZjFlYlU4ZTVIM0tmTkRBWEJlaFh0U2pndWprZDh1aG90WjQtelZYOHcxMGI4SUdKRUhRNC1RZW45d0JNcEM0QTJFRmhyZnZOLWxaSUJpS0EwODJZRVRZc1dHXw?oc=5</link>
-      <guid isPermaLink="false">fe4df51943831904</guid>
-      <pubDate>Fri, 11 Dec 2026 09:41:09 +0000</pubDate>
-      <category>日本経済新聞</category>
-    </item>
-    <item>
-      <title>[日本経済新聞] イスラエル政権交代、米国と関係改善へ 新首相「国際的地位を回復」</title>
-      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTFA3SHdYSkNzYmQ5WnB1YzhvS1d3SjZyY0ZXV1BpeEdiMkc2SXFXWVRSdFdRejg1OGt4LUNRdE5OdFA1eDlmcDB6d2xDb05NQnRfTGdGcjZuNWRkX0hQQjRVRm5DNElLWlR4bDBmQQ?oc=5</link>
-      <guid isPermaLink="false">348c5c5d437d7c57</guid>
-      <pubDate>Fri, 11 Dec 2026 09:31:04 +0000</pubDate>
-      <category>日本経済新聞</category>
-    </item>
-    <item>
-      <title>[朝日新聞] 「カメ止め」上田慎一郎監督が明かす 新作映画を「縦型」にした理由</title>
-      <link>https://www.asahi.com/articles/ASVDB32B5VDBUHMC00HM.html?ref=rss</link>
-      <guid isPermaLink="false">62ecd55cabbed02b</guid>
-      <pubDate>Fri, 11 Dec 2026 09:30:00 +0000</pubDate>
-      <category>朝日新聞</category>
-    </item>
-    <item>
-      <title>[毎日新聞] 東大落選「世界から取り残される」 年500億円逃し研究者落胆</title>
-      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPUWpSYlJYZ0EtZE52aHNfdkU5OEMtMWRvWGFiVWRJa3I3Z1RVVFpvUVZfUENzLUFxdkU4em5VSGM2bFNtU3U1N3FKV29fNVQtdzMzSGtRazIxaUgwWjM0TFpRbHJjbFFO?oc=5</link>
-      <guid isPermaLink="false">dd1d97bcb9c6ba0c</guid>
-      <pubDate>Fri, 11 Dec 2026 09:30:00 +0000</pubDate>
-      <category>毎日新聞</category>
-    </item>
-    <item>
-      <title>[NHK] アイゼンコット新首相“ガザ和平計画を尊重し完全に実施する”</title>
-      <link>https://news.web.nhk/newsweb/na/nd-20261211de90076</link>
-      <guid isPermaLink="false">b6cd0c0c20e9c6d9</guid>
-      <pubDate>Fri, 11 Dec 2026 09:19:00 +0000</pubDate>
-      <category>NHK</category>
-      <description>イスラエルの新しい首相に就任したアイゼンコット氏は、議会演説で、ネタニヤフ前政権のもと実施が遅れていたガザ地区の和平計画について「尊重し完全な実施に向けて取り…</description>
-    </item>
-    <item>
-      <title>[日本経済新聞] 東京大学、国際卓越大学に2度目の落選 改革案「具体性欠く」</title>
-      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZZW9oTFlmWENxeG44RWt5cW1OVVJGQ2tQai1qMThvRTZkWEo3b3MyTWc0UDZQRW1WMTBMaGZOamt4am5PczFaeVZkWS1zaWp0cF9oSFczNzVVS2lZOWVxUHBmSUhjM3dnRkI0VQ?oc=5</link>
-      <guid isPermaLink="false">aa0666ecc7377f3f</guid>
-      <pubDate>Fri, 11 Dec 2026 09:01:50 +0000</pubDate>
-      <category>日本経済新聞</category>
-    </item>
-    <item>
-      <title>[朝日新聞] 習近平氏が13～16日に訪米 トランプ氏と今年4度目の会談見通し</title>
-      <link>https://www.asahi.com/articles/ASVDC2SL4VDCUHBI01XM.html?ref=rss</link>
-      <guid isPermaLink="false">ff9e02326557faea</guid>
-      <pubDate>Fri, 11 Dec 2026 08:57:38 +0000</pubDate>
-      <category>朝日新聞</category>
-    </item>
-    <item>
-      <title>[読売新聞] 東京円、１７銭安の１ドル＝１６１円２３～２５銭</title>
-      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE85RlNaNWpiTnpZNUc3aE9TcGVqSXdGanJxajVDNGhMQkFZVnVGaklQWVpuQ19hb2tONHY4NmFwWEpUZS1aSmFxVkpTREY5alM3X1F3cW95MGFPYzV0cFA3VlNKbFg?oc=5</link>
-      <guid isPermaLink="false">e4f8134c4964f250</guid>
-      <pubDate>Fri, 11 Dec 2026 08:51:00 +0000</pubDate>
-      <category>読売新聞</category>
-    </item>
-    <item>
-      <title>[読売新聞] 読売３３３は１３０４円安の５万４８３円…９割の銘柄が値下がり</title>
-      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GVXB5djgzdGx4OE9icG9LOTRpOXVMNmE1clNjbTlIS3k1YXhfbXdudnpjX3J4dTFHRUpiQnptd0R4T3RkYzdSMXVmYl9ndUs4OENWYVRIQkVDc1ZaazJuenpaaHY?oc=5</link>
-      <guid isPermaLink="false">cbb53ba33d16d199</guid>
-      <pubDate>Fri, 11 Dec 2026 08:23:00 +0000</pubDate>
-      <category>読売新聞</category>
-    </item>
-    <item>
-      <title>[毎日新聞] 習氏が訪米・G20出席へ 年内4度目の米中会談も 中国外務省</title>
-      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WUzRhWUNwd3V6Xy1DVnFiRGNQODM4UExzNGJOeXNWU3czVkhKX053eWRrVUdzaFU2M3V3TDVabl9xTGpEXzdtd0dTQmRTbU00c2h0VVhNZEVCdzlXX1JHZW53bl9YcGZh?oc=5</link>
-      <guid isPermaLink="false">993a4166490b5df2</guid>
-      <pubDate>Fri, 11 Dec 2026 08:18:58 +0000</pubDate>
-      <category>毎日新聞</category>
-    </item>
-    <item>
-      <title>[日本経済新聞] 習近平氏が13〜16日に米国訪問、中国外務省発表 トランプ氏と会談へ</title>
-      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTE1rMW9Ga2pKQV95ZnNyVEJXMTFETVhMRjJGVy1ReGxONTNSN2t4c0RPWGpmVThKZkFsMDZCd2RkYUhTQW5Hc0QySWVyRnN4UHNCTDROektFa0c5cklaMExBTkZEOWxvSG8wbmtDeQ?oc=5</link>
-      <guid isPermaLink="false">a0b4b07618b31c16</guid>
-      <pubDate>Fri, 11 Dec 2026 08:13:59 +0000</pubDate>
-      <category>日本経済新聞</category>
-    </item>
-    <item>
-      <title>[日本経済新聞] 欧州国債早朝 ドイツ長期金利、低下 3.1%台半ば</title>
-      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTE5IRGJhNFR3djFsczBySEw4UElPSVNtb21RZFRHQ3lzY1lLbUV3RHM1M05OcnE4c3hNUlJLY1FZMTJwMkxudGdpeC1jQ3ZlUVltc1hueTVjOXJXRnlJREtVcjU3Rjlna3VycVNUUg?oc=5</link>
-      <guid isPermaLink="false">75b8a0345c88dbc3</guid>
-      <pubDate>Fri, 11 Dec 2026 07:50:41 +0000</pubDate>
-      <category>日本経済新聞</category>
-    </item>
-    <item>
-      <title>[日本経済新聞] 進む中国「AI一帯一路」／松本大氏 茶道・文学が役に立つ／都心家賃は上昇（2026年12月11日版）</title>
-      <link>https://news.google.com/rss/articles/CBMiakFVX3lxTFAwTi1HS1dxOEU4VkJkTjcyTXZuSmpBRmJTS25uSUw2cFBwQ3p3aEU2MThBdGVEdEdTVzY2OUtxcnNrLWszWWM5elRpU3g2SHNsaWFOTXg2TmFHNE9XMERERkFzbEl2a2hiM0E?oc=5</link>
-      <guid isPermaLink="false">b6053bee505b0895</guid>
-      <pubDate>Fri, 11 Dec 2026 07:50:12 +0000</pubDate>
-      <category>日本経済新聞</category>
-    </item>
-    <item>
-      <title>[毎日新聞] ウクライナ、道新記者拘束を「圧力」と非難 日本との連帯表明</title>
-      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HbXIyM2xuRlZyRWhKeENRRFVuNmNDZ2tBVTBTLUJRN2M5VWUyRnR4Zkl4dTdLOU5DcDYzM2pBYWVleGgxSFFtN1k3RlBuMnVQQmhKMERaT3NhT05GcG16SjlmbUd1Y3B5?oc=5</link>
-      <guid isPermaLink="false">0bb40b41e6e6957f</guid>
-      <pubDate>Fri, 11 Dec 2026 07:48:00 +0000</pubDate>
-      <category>毎日新聞</category>
-    </item>
-    <item>
-      <title>[読売新聞] 楽天証券、２７１万人に２０００円相当支払い方針…預かり資産残高や年収情報など流出</title>
-      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4RWNvdnRHc3RqWHVSbGh3WmluOTBFaGtBVGpVY2dsNnlMQlhxdGZscWlDbW1WQm1xb2VId0ZCc2pHMVNaWmptTWdZWTZ5OVppQldQM1kzcXAzbjNZckF0T0FtV2o?oc=5</link>
-      <guid isPermaLink="false">59096b4604a0f580</guid>
-      <pubDate>Fri, 11 Dec 2026 07:44:00 +0000</pubDate>
-      <category>読売新聞</category>
-    </item>
-    <item>
-      <title>[毎日新聞] WSJ日本版：NY地下鉄の中国人移民暴行死、突き付けられた課題</title>
-      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE92T29KdVJaOHBVaGpEcXdmaU9tTFhHZzluTHlNbHYtWTEyTl9aTHRNV2Y0c3ZoSUxBQVF0UjBQNU5DUTR6YWk0b05PUnJQYXRINmMxczc0SlNZZ3NMcE1HUDlHNDZzaDNy?oc=5</link>
-      <guid isPermaLink="false">8cf85ac82fb82885</guid>
-      <pubDate>Fri, 11 Dec 2026 07:29:00 +0000</pubDate>
-      <category>毎日新聞</category>
-    </item>
-    <item>
-      <title>[日本経済新聞] 欧州外為早朝 ユーロ、対ドルで小幅安 1.07ドル台後半</title>
-      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTE5MUU9ScTVVSmw2eDBxT3JnSlMzZlk0NFZTX3FKNTN3eFJNVWlZdnR6dnltaGRhS3JmTU9BNm9zclJuQ2tqZVo5YkZzbmxOVllCbDgzMDhqaUVFVS0xa21QRzNITGp4Y2NwV25Qcw?oc=5</link>
-      <guid isPermaLink="false">eb56238eaba45cce</guid>
-      <pubDate>Fri, 11 Dec 2026 07:14:57 +0000</pubDate>
-      <category>日本経済新聞</category>
-    </item>
-    <item>
-      <title>[読売新聞] エヌビディア、所有権保持したまま顧客提供の仕組み導入へ…フアンＣＥＯが中国人女性との不倫「重大な過ち」</title>
-      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmSHRBNU8wcWFWWnQzbWswb3FFRGdWNzUzd3p3dGV2bHMwTnh1LTVYUTktX0U2Uk5GUER2YngycWdFcFpLLXJHMjZIUW5YQ0tJUDBCMkxMOV9IS3FKQ0doRkdB?oc=5</link>
-      <guid isPermaLink="false">837e4d1b451fdf68</guid>
-      <pubDate>Fri, 11 Dec 2026 07:05:00 +0000</pubDate>
-      <category>読売新聞</category>
-    </item>
-    <item>
-      <title>[読売新聞] 異業種合同で新規事業を創出へ SMBC日興証券が取り組む｢ハッカソン｣とは…</title>
-      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BNVJ0V1hESERQdTRBaWctNVY4NlhNbjA4V1dEblhRRnh0OXBodGN5WDdTTWhsMVNyUHgtMGh4Y05tRnRXSk9FQWpNcnBtNGprYjl4OTNPcE5vTy1Vc2FLUnhOdjc?oc=5</link>
-      <guid isPermaLink="false">19c0c6bcfb1d4f8f</guid>
-      <pubDate>Fri, 11 Dec 2026 07:04:00 +0000</pubDate>
-      <category>読売新聞</category>
-    </item>
-    <item>
-      <title>[日本経済新聞] 最先端AIのリスク評価、国際ルール整備を 経団連が提言へ</title>
-      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTE5ULW9Gd3JtOTUtSGJxMjN4a3Nlb3dya0MxZmdRWGtfNi1XWGhBdXBtV2lOTWkzWWRDY2k4MkJPenU5TGI0S3dWYlV3czJERl9yVW9MdlpUWWUwZ1pxbHpJM1dMTzhadjhqWkttdg?oc=5</link>
-      <guid isPermaLink="false">fc01f7c28dd2bdc7</guid>
-      <pubDate>Fri, 11 Dec 2026 07:00:00 +0000</pubDate>
-      <category>日本経済新聞</category>
-    </item>
-    <item>
-      <title>[日本経済新聞] 特殊詐欺対策で自民党が提言案 「国際電話の利用、希望制に」</title>
-      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTE13M01LZjJ2VkZwV2JpazluUVZvc2ZNTWQzWC1GSlVXTGdEZEZZMW1vM09IODFNZVUtbnJWV3JRSDNLZVZSR3d3UzA3RFdoaGloRkpKbWdSdnZWcnpTVGFLQlI1cHFfNmxiU3dMNg?oc=5</link>
-      <guid isPermaLink="false">6c4dfe1035b3965e</guid>
-      <pubDate>Fri, 11 Dec 2026 07:00:00 +0000</pubDate>
-      <category>日本経済新聞</category>
-    </item>
-    <item>
-      <title>[朝日新聞] 中国、雇用の安定を重視 AIの影響にも対応 来年の経済運営方針</title>
-      <link>https://www.asahi.com/articles/ASVDC10B7VDCUHBI01NM.html?ref=rss</link>
-      <guid isPermaLink="false">401ee00094b0b919</guid>
-      <pubDate>Fri, 11 Dec 2026 07:00:00 +0000</pubDate>
-      <category>朝日新聞</category>
-    </item>
-    <item>
-      <title>[毎日新聞] しまむら、新ロゴ「S」で世界へ 「ファッションセンター」消え</title>
-      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiNWlsTmdTU3J6anlwaXYxQnJsSkhvLTJ2UlEtUEJCLVdVWXNRb1M1VnRGZjRTaHdqdWtIWXI2Wk5NbmZoN0VKWXpfV2cwWm0zNlVaN2VpeG40cW5lZ1lWaUYzcEc0Q2hI?oc=5</link>
-      <guid isPermaLink="false">a36e391ccddd5a67</guid>
-      <pubDate>Fri, 11 Dec 2026 06:55:39 +0000</pubDate>
-      <category>毎日新聞</category>
-    </item>
-    <item>
-      <title>[読売新聞] 日経平均終値、２２４９円安の５万７５６４円…２日ぶりに下落</title>
-      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzVGlFa0RxZ3Y3UGNHTl9mT3lLcEhjaTlIV2ZPUEpIaFhZS2xMSTFwTkFqdzBsQ0ZvTXFfcTc1bnFyX2FDT0pyLXF5Yld2U0tLX2F1TWhlelYwZE1Ra0otX3lCRmk?oc=5</link>
-      <guid isPermaLink="false">fe3977f1bdff3936</guid>
-      <pubDate>Fri, 11 Dec 2026 06:42:00 +0000</pubDate>
-      <category>読売新聞</category>
-    </item>
-    <item>
-      <title>[NHK] 韓国 イ大統領の支持率が最低に 最高裁長官弾劾可決に批判も</title>
-      <link>https://news.web.nhk/newsweb/na/nd-20261211de90170</link>
-      <guid isPermaLink="false">4edd16bc81ffb989</guid>
-      <pubDate>Fri, 11 Dec 2026 06:41:00 +0000</pubDate>
-      <category>NHK</category>
-      <description>韓国の世論調査でイ・ジェミョン（李在明）大統領の支持率が就任後、過去最低を更新しました。2年前の「非常戒厳」への対応などをめぐり、与党が提出した最高裁判所の長…</description>
-    </item>
-    <item>
-      <title>[毎日新聞] 札幌の路上プロポーズ、ライブカメラに カップルに世界から祝福</title>
-      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBdkRlal9sNTZLRm1DZ1k2RE40dkxQT0Jrd1M2cGRtSm1yeUdtTnp1ODNTUUMyV2Zqb3FWbWE3LVM4OXVmVVBsY0ZDazNYNk80M2x4NFBHR1Fsd3dYVzhIMG1LNWRFSXJq?oc=5</link>
-      <guid isPermaLink="false">d7fda8d380e887ed</guid>
-      <pubDate>Fri, 11 Dec 2026 06:34:34 +0000</pubDate>
-      <category>毎日新聞</category>
-    </item>
-    <item>
-      <title>[毎日新聞] センバツ21世紀枠候補、中国地区は西条農 独自の料理開発</title>
-      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZanpMTUExX2JuNzFyRE1saGJzdUhVNEU2WFlIU3V1Ym04akRUSV9KSk43SDRQRFUwSjR0XzVhamRjMEFaWVNyclpZXzZnTVJiOFhkYkRVY0NQanRPZjFhZHhaUXA5ZEtk?oc=5</link>
-      <guid isPermaLink="false">ba362a09676d1d2e</guid>
-      <pubDate>Fri, 11 Dec 2026 06:14:27 +0000</pubDate>
-      <category>毎日新聞</category>
-    </item>
-    <item>
-      <title>[日本経済新聞] 自民、核持ち込み｢米国の要請把握を｣ 三原則の例外明記案に慎重論</title>
-      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTFBRSkJjMTc1QjlmR1hrYmhIU2JQb3h2d044S3BuSDdzeHg2Y1A4dXZnQ1BZMi0tdXBYRVVJQURWOEp6MEhCSUVFYWtiYkQ0SnJrd24wVGI5dHN4UkdrUnNZT0VBM3hlS2NGaXptbA?oc=5</link>
-      <guid isPermaLink="false">8d565e1257227da1</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-      <category>日本経済新聞</category>
-    </item>
-    <item>
-      <title>[読売新聞] 中国人移民が地下鉄で暴行受け死亡、トランプ大統領が習主席と電話会談…遺族の訪米手続き進める</title>
-      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqcnFRbGRJSDhJNm1PcUE2UlFUd0JkMXN5MDBFczRNbWpjeHJkQVpTTU42Sm9hNHhRQ1Vjb1hfTVdiOEFLblljT1ZsdUItdHM2cjhZVEJ4Z01NRklMalA2SktR?oc=5</link>
-      <guid isPermaLink="false">f3de1dc30c61981c</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-      <category>読売新聞</category>
-    </item>
-    <item>
-      <title>[読売新聞] トランプ氏、米中貿易戦争の休戦期限「延長する」…農産物購入「さらに多く買うこと約束」</title>
-      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DVnl3cmJtMHB0Vllkd3lLYm9EODJtMzBLanR5b1RGQjhjbUR5V0hCV243bGdtMEppbk9PUE1MRHg5eUN2TlpNWERIaW5pb1ZsZi1JcExxdnJ0UnYwN3paWkpRUFg?oc=5</link>
-      <guid isPermaLink="false">34450c30708f8b7d</guid>
-      <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-      <category>読売新聞</category>
-    </item>
-    <item>
-      <title>[日本経済新聞] UBE、米国にポリウレタン原料の製造設備を新設 28年度稼働</title>
-      <link>https://news.google.com/rss/articles/CBMibEFVX3lxTE9OUm9pTUN2MkJSdUNKUHNWWXVoTHpUS3VnclZqTnVsLUtVLTJENm5fWEJpOTJ5ZGJERDlESjUzSEhMaHdKWl83Ql93THFhZ1cwdFJzNV9zVXYtd0V6aW9feVN6a2FBNjMzMEV6LQ?oc=5</link>
-      <guid isPermaLink="false">e30b2a2ba0d7c328</guid>
-      <pubDate>Fri, 11 Dec 2026 05:31:08 +0000</pubDate>
-      <category>日本経済新聞</category>
-    </item>
-    <item>
-      <title>[読売新聞] 「世界に通用する国産ＡＩ開発のラストチャンス」…ノエトラ・丹波廣寅社長「インターネットやクラウドの二の舞いにしない」</title>
-      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE83aExaUHQ1UF9ybkdFSHVTT1VhR05DSkRjVWRtNG9vdWJONi1jaG5mZkgybF8yYVNQRU8tbGQ4dGtXWkd2UDVEcG90WFFhbEJLNEVxWnFYZWRoQWV4LXVNTHBDUEo?oc=5</link>
-      <guid isPermaLink="false">7ebdd78f5e261482</guid>
-      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
-      <category>読売新聞</category>
-    </item>
-    <item>
-      <title>[読売新聞] 財務省の三村淳財務官、外国為替市場の円相場に「行きすぎた動きは当然是正される」とけん制</title>
-      <link>https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPMzJuYWctOGR4ZlF6TW52bExGcXF3ZHdzQ1hVd0kwblR6YlNteEdSLXVmbnZvYV9aUV9TOXBvbUY3cE0wODZTX0tVbzRnRlE0dG50VVZaaW1HbGcybmx1cm5Ra0U?oc=5</link>
-      <guid isPermaLink="false">07b46731d8b03d35</guid>
-      <pubDate>Fri, 11 Dec 2026 04:54:00 +0000</pubDate>
-      <category>読売新聞</category>
-    </item>
-    <item>
-      <title>[朝日新聞] トランプ氏盟友のネタニヤフ氏退任 イラン軍事作戦に変化は起きるか</title>
-      <link>https://www.asahi.com/articles/ASVDC1556VDCUHBI008M.html?ref=rss</link>
-      <guid isPermaLink="false">eccb56ab401cf165</guid>
-      <pubDate>Fri, 11 Dec 2026 04:40:00 +0000</pubDate>
-      <category>朝日新聞</category>
-    </item>
-    <item>
-      <title>[毎日新聞] WSJ日本版：米国連代表部を揺るがす泥沼の確執 ナンバー2「蚊帳の外」</title>
-      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wc0Fqc09ORExGSjdlWFNWMkx4XzVRb3AwNXVfcWpfVWo3cmRNZjNtc3dRTnVpaFg0X1AxVHppS3NEVUVvU3RVWjdaenI4bkNYTTJ4R1J4dVZ3VWJkMlhmZElieVZ1MElI?oc=5</link>
-      <guid isPermaLink="false">4a32784925a74af1</guid>
-      <pubDate>Fri, 11 Dec 2026 04:22:00 +0000</pubDate>
-      <category>毎日新聞</category>
-    </item>
-    <item>
-      <title>[NHK] 高市首相 来週G20サミット出席で“経済成長など取り組み訴え”</title>
-      <link>https://news.web.nhk/newsweb/na/nd-20261211de90100</link>
-      <guid isPermaLink="false">7a07caed81a3ee4a</guid>
-      <pubDate>Fri, 11 Dec 2026 04:20:53 +0000</pubDate>
-      <category>NHK</category>
-      <description>高市総理大臣は来週、アメリカのマイアミで開かれるG20サミットに出席する予定で、尾崎官房副長官は、経済成長やエネルギーなどの国際的な課題について日本の取り組み…</description>
-    </item>
-    <item>
-      <title>[毎日新聞] 近事片々：米国に説明がつく…</title>
-      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OeEIzREdhYlJTekdEN3NWMnlGRWJMRHpiQjZiQUtDdjVBS1dXa09xSzhWb1NFMmdULS1TQlh2dXo4cWZtLWJTMGNVeGp5ZkI5MXBDblhEWEExRnc4U2V2RXJKWnQ4c0Zt?oc=5</link>
-      <guid isPermaLink="false">888c2ddf627829ed</guid>
-      <pubDate>Fri, 11 Dec 2026 04:11:06 +0000</pubDate>
-      <category>毎日新聞</category>
-    </item>
-    <item>
-      <title>[毎日新聞] ウクライナ、日本との連帯表明 露の道新記者拘束「圧力だ」非難</title>
-      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VZGltMzZ6eEFjV0pqZGxlNzZ3RjNBaFB5X1owdUhzVWRaOEZfcFFXMlZVQTRnbHNhd1hOc2xPR2toTEJOMTEzU29SZGJkMUtMRktaaV8zNXp6QXRtLVNkQU05YTh6MVMy?oc=5</link>
-      <guid isPermaLink="false">d24f67221b925128</guid>
-      <pubDate>Fri, 11 Dec 2026 04:10:44 +0000</pubDate>
-      <category>毎日新聞</category>
-    </item>
-    <item>
-      <title>[毎日新聞] シネマの週末・この１本：ジュインはリンゴが嫌い 世界の複雑さ示す</title>
-      <link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fbHl4Tkw5a2RNVl9ZcGUwZ0t4blZtTktsN2FMSU9MZ2VEUGluaktTTHhtNlo1clU2dzR2N2hYSGNrZ2cxLXFHSmtmX3dCZ2RwODhLWDdDNDFvQWFOOW1SNUtfZUdrM3Rs?oc=5</link>
-      <guid isPermaLink="false">3e00976e12a03422</guid>
-      <pubDate>Fri, 11 Dec 2026 04:10:27 +0000</pubDate>
-      <category>毎日新聞</category>
-    </item>
-    <item>
-      <title>[NHK] ノーベル賞授賞式 そ※合憲三さんにメダル授与</title>
-      <link>https://news.web.nhk/newsweb/na/nd-20261208de88371</link>
-      <guid isPermaLink="false">f27ee900839b3e81</guid>
-      <pubDate>Fri, 11 Dec 2026 03:24:00 +0000</pubDate>
-      <category>NHK</category>
-      <description>ことしのノーベル賞の授賞式がスウェーデンのストックホルムで行われ、化学賞に選ばれた東京理科大学栄誉教授のそ※合憲三（そあい・けんそう）さんがスウェーデン国王か…</description>
-    </item>
-    <item>
-      <title>[朝日新聞] シンガポールの空港で不正アクセス パスポート含む170万人分流出</title>
-      <link>https://www.asahi.com/articles/ASVDC0VZHVDCBQBQ1L2M.html?ref=rss</link>
-      <guid isPermaLink="false">04025ba7d7d9da9b</guid>
-      <pubDate>Fri, 11 Dec 2026 03:14:41 +0000</pubDate>
-      <category>朝日新聞</category>
-    </item>
-    <item>
-      <title>[読売新聞] イスラエルで４年ぶり政権交代、退陣のネタニヤフ氏「すぐに元通りに直す」…アイゼンコット首相の新政権発足</title>
-      <link>https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhaXFiTzhrcWFNOVFMY1JwLVZVMjBQSlFlTWhlRzZMNkczc0VOcjgxZ2k1cHpUYTNfME9TUF9CZWdtMmZXZEY1ekgzdmlfbEpRbXJDYlE0YlBNSU1kZjZLNnVn?oc=5</link>
-      <guid isPermaLink="false">7fe7868274ee5070</guid>
-      <pubDate>Fri, 11 Dec 2026 03:03:00 +0000</pubDate>
-      <category>読売新聞</category>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:01:43+09:00",
+  "updated_at": "2026-12-20T09:29:39+09:00",
   "sources": [
     {
       "id": "nikkei",
@@ -31,453 +31,453 @@
   },
   "items": [
     {
-      "id": "a9189dae03ece4c5",
-      "source": "yomiuri",
-      "source_name": "読売新聞",
-      "title": "米商務省、「ユビタス」など日本企業３社も先端半導体の輸出規制対象に…ＡＩ半導体横流しに関与と指摘",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43TmFfNU0weG9kR2lycEo5czdxRk1kSklMWV8wbkdRMm5xWHN3VHRyaEp4U0UtaksyVTM4bjhobHBUVmVzMGI5cTVWNjJpSVZCVzFDeUprN0UwVWJDXzdyMlFJSGI?oc=5",
-      "published": "2026-12-19T00:57:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "774c17b9c9773974",
-      "source": "yomiuri",
-      "source_name": "読売新聞",
-      "title": "安保３文書改定に米国「高市首相の取り組みを支持」、英独も歓迎…中露北は反発「軍国主義の復活を画策」",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfY3g1ZUJLYlk0dkxhSDBTM1dtelA4ZTA5M20xdTVHMXBOOUxPeEpwaHVxeUNqUEszb2hkajRxRHdRQzJmUU1FWHBqeHdheVdVUXFOMTlraVEzOEo0OW1iczJB?oc=5",
-      "published": "2026-12-19T00:47:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "7e9aab147308fbda",
-      "source": "mainichi",
-      "source_name": "毎日新聞",
-      "title": "トランプ氏の台湾巡る発言「不正確な引用」 中国が分断狙ったか",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByN3FqcTYyQ0ZNRVdiNmFNNXdJOC11M0xrSndRS0p1TkJkTlAyVjJ6S3pEdTNieVppV2U1RUt4ek01RHVXYS1ZWkE2eEsyT3hyVFNzREZaNnZHZjhBZzYxbVNQYy1hamp3?oc=5",
-      "published": "2026-12-19T00:37:15+00:00",
-      "summary": ""
-    },
-    {
-      "id": "10df9b5c03be906e",
-      "source": "mainichi",
-      "source_name": "毎日新聞",
-      "title": "エヌビディア製チップを中国に横流しか 台湾企業の従業員ら拘束",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45azdINzdvM1FGei1HUnFiYlJNX3VENmdHM3BsQTNDLWhSVS1vQjhKRm83REJTNktzOTNnaG1hbjdpSzAzMlBnLVJvV3VweWJJTGZNM3VNeXdRYVlhWldJQ2NfT285Z1lD?oc=5",
-      "published": "2026-12-19T00:32:43+00:00",
-      "summary": ""
-    },
-    {
-      "id": "1bff4fd8e91829ef",
-      "source": "asahi",
-      "source_name": "朝日新聞",
-      "title": "核なき世界は遠のくのか 核禁条約会議で見えた「分断」と対話への道",
-      "url": "https://www.asahi.com/articles/ASVDH3C8LVDHUPQJ004M.html?ref=rss",
-      "published": "2026-12-19T00:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "f1a8d720447c7e0f",
-      "source": "asahi",
-      "source_name": "朝日新聞",
-      "title": "海外首脳のメイク代事情は マクロン氏は450万円、公費どこまで?",
-      "url": "https://www.asahi.com/articles/ASVDL0QF1VDLUHBI01BM.html?ref=rss",
-      "published": "2026-12-19T00:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "b9230443cb243f3c",
-      "source": "asahi",
-      "source_name": "朝日新聞",
-      "title": "北朝鮮で党中央委総会始まる 核戦力の強化策示すか、対米政策も焦点",
-      "url": "https://www.asahi.com/articles/ASVDL7V46VDLUHBI00RM.html?ref=rss",
-      "published": "2026-12-18T23:50:30+00:00",
-      "summary": ""
-    },
-    {
-      "id": "19cc76da5fb5b7e1",
-      "source": "nikkei",
-      "source_name": "日本経済新聞",
-      "title": "中国「戦後秩序への重大な挑戦」 安保3文書改定受け日本に厳重抗議",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WY1pOMjBlb3FFNVlTMVJma2xFODduZ0VUQlh3VTV0VmxROTlqX1djeTJ3RE00em5RRUVoT3FheEhzWEN3MTBweUtZRFdNclpDcHppMEVRVFd4N2p4QTNMM0QtXzl6bVZ6MFkwZQ?oc=5",
-      "published": "2026-12-18T23:48:10+00:00",
-      "summary": ""
-    },
-    {
-      "id": "72be86a62d1195d9",
-      "source": "asahi",
-      "source_name": "朝日新聞",
-      "title": "トランプ氏「話つかなければ在韓米軍撤退」 正恩氏とは「来年会う」",
-      "url": "https://www.asahi.com/articles/ASVDL7T94VDLUHBI00QM.html?ref=rss",
-      "published": "2026-12-18T23:46:27+00:00",
-      "summary": ""
-    },
-    {
-      "id": "86ea8bb8b4f42167",
+      "id": "0aabfae32a0e9698",
       "source": "nhk",
       "source_name": "NHK",
-      "title": "トランプ大統領“来年キム総書記との会談予定されるだろう”",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94165",
-      "published": "2026-12-18T23:33:38+00:00",
-      "summary": "アメリカのトランプ大統領は韓国のイ・ジェミョン（李在明）大統領との会談の冒頭、「私は北朝鮮のキム・ジョンウン（金正恩）総書記と、とても良好な関係を築いている。…"
+      "title": "セルビア工場爆発「ロシアによるものと米情報機関が判断」報道",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261220de94464",
+      "published": "2026-12-20T00:18:39+00:00",
+      "summary": "ヨーロッパ南東部のセルビアで16人が死亡した防衛産業の工場での大規模な爆発について、アメリカの有力紙ニューヨーク・タイムズは、アメリカの情報機関が爆発はロシア…"
     },
     {
-      "id": "a2cf5896751cb25b",
-      "source": "yomiuri",
-      "source_name": "読売新聞",
-      "title": "ＪＲ水戸駅南口に茨城県内初の「ラウンドワン」来春オープン…「水戸オーパ」閉業の駅直結ビル３～９階に",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uTzVwQTkzSnIxNTRXX2doVXlMNDl3R3g1RzRHZV9MeFVfU3NOSUdrdFlRdVdRWmg1bENxLW1OckVyY0dVZUdXZ0ZVUHV5Vzd6LUdWX2o3bDNmNmRTODJJWk43T1A?oc=5",
-      "published": "2026-12-18T23:25:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "51a2cf8e6e97b90a",
-      "source": "asahi",
-      "source_name": "朝日新聞",
-      "title": "新たな国連トップ、年内の選出断念か 「代行」調整する異常事態",
-      "url": "https://www.asahi.com/articles/ASVDL71RPVDLUHBI004M.html?ref=rss",
-      "published": "2026-12-18T23:06:58+00:00",
-      "summary": ""
-    },
-    {
-      "id": "ce16ccdbf57863c5",
-      "source": "asahi",
-      "source_name": "朝日新聞",
-      "title": "政権交代しても止まらないイスラエルのガザ空爆 西岸では変化の兆し",
-      "url": "https://www.asahi.com/articles/ASVDL2SGTVDLUHBI00BM.html?ref=rss",
-      "published": "2026-12-18T23:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "0ecf68a6d6f19cf7",
-      "source": "mainichi",
-      "source_name": "毎日新聞",
-      "title": "米国防総省「正しい方向への一歩」 日本の安保3文書改定を歓迎",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iOUQ5ak1UTU9rSy1BVS16MzhXaDdVYWY1ZHVES2syd0ItWkNqN1dpVVdzQVBSZTIyNEZXQTZIWUNaQTdjMEQ1S0piZzRpbms2c0hRbnFtajNBRU1rZHMyclE4VEpjQXgy?oc=5",
-      "published": "2026-12-18T22:47:41+00:00",
-      "summary": ""
-    },
-    {
-      "id": "a7c2b87bdc313394",
-      "source": "asahi",
-      "source_name": "朝日新聞",
-      "title": "国連事務総長とは？ 二つの大きな役割は、大国が選出阻める理由は",
-      "url": "https://www.asahi.com/articles/ASVDL7DCDVDLUHBI006M.html?ref=rss",
-      "published": "2026-12-18T22:42:54+00:00",
-      "summary": ""
-    },
-    {
-      "id": "38077e38ab6f5edd",
-      "source": "asahi",
-      "source_name": "朝日新聞",
-      "title": "ウクライナ元総司令官、駐英大使辞任の意向 大統領選出馬に意欲か",
-      "url": "https://www.asahi.com/articles/ASVDL7DNGVDLUHBI002M.html?ref=rss",
-      "published": "2026-12-18T22:16:12+00:00",
-      "summary": ""
-    },
-    {
-      "id": "79f29bafb6e505d7",
+      "id": "d57ccd03e6ce9968",
       "source": "nikkei",
       "source_name": "日本経済新聞",
-      "title": "中国銀行：大量保有報告書 提出者：株式会社中国銀行：日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KcnZhdEpSaUlEUlc2b3cwTDdPZ3VoVlh6MEFHRlhRekZTM3AwekhtLXVMZXFzX0pnUDVGSWgyaW13WkNqU1FoLWljMS1oaWt6Z2tybjAzTHZGUGgzREhFRHNKbnlJZDBDWjhpWA?oc=5",
-      "published": "2026-12-18T22:14:53+00:00",
+      "title": "米国防総省、対日防衛費増額の要求下ろさず 「責務果たして」",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kVUp4Qi0xZUYwS2tJdDFmU28tX2dCc0RrOWwyUGxsMzhZLVktQWViMnVMdEEyRzVuMUhlZGZ4b1lJNjlTN3J4bUVEWWJpeDVFTFc4SWhXVDlhRmh2SW5pWXZsNzFySmg0SWdYSA?oc=5",
+      "published": "2026-12-20T00:18:16+00:00",
       "summary": ""
     },
     {
-      "id": "0c128119dbb98d26",
+      "id": "689004b7f2bf9728",
       "source": "yomiuri",
       "source_name": "読売新聞",
-      "title": "電動車シフト進む欧州企業、導入ずみ６割近くに…フルサービスリースに高い関心",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qcFNhdUtsSnBCRzh0dm8tZHNJTUIzUWF0WmVSN2sydUtHbzhNMC1tOW5QTlJRVUxJMU9zWGhNV1RrOWJKb195bFFXLWRBVC1mam5vU3Y1ckFBLXo1dXFueHRzY3g?oc=5",
-      "published": "2026-12-18T22:00:00+00:00",
+      "title": "ゆうちょ銀「限度額撤廃」巡り綱引き激化…利用者逸失利益は年４８５億円、民間金融機関は反発",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TX0NyeXBoRVIwdF91YVg0emlYSlRCQ3ZFZXo3UEhGQWlzZ19OYmM2NFBadHFDN0pGaWhwUW4tZ1JXVVpJTks4RDBwb21xZ2UwaFlJa2lLVEJBbXhpZWZFZV9yaDI?oc=5",
+      "published": "2026-12-19T23:52:13+00:00",
       "summary": ""
     },
     {
-      "id": "b93a08a907020522",
-      "source": "yomiuri",
-      "source_name": "読売新聞",
-      "title": "ＮＹダウ３日続伸、終値６００ドル高の４万９５７４ドル…ＩＴ関連銘柄を中心に幅広く買われる",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xaFYtdWlmSFVtNEFFLWlEUzlTWUd0aFMyaW1hZUFMRUpSbmFJaTJfVEQxd2ZpNTlfbFNpelF1RXpNZVpYQW9rUUNBVTI2VUpHLXNRdjdrSEVhZWpSWGxPRXAwd3k?oc=5",
-      "published": "2026-12-18T21:50:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "9e8836c55212c827",
-      "source": "nikkei",
-      "source_name": "日本経済新聞",
-      "title": "米国株、ダウ続伸し600ドル高 ハイテクや消費関連が高い ナスダックも続伸",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96eXhQYW13bkhWZi1sWHhRYXFNbzRNRFF1cl9fbGFCRWZTMmhLRnBVLTFVY1JFN3ZQSENyRWw5T253UllzblFOVUlwYXRjZ012WWN2V1pGTllhaVZJaDBtM3AtYU5QcVluVnBHSg?oc=5",
-      "published": "2026-12-18T21:46:53+00:00",
-      "summary": ""
-    },
-    {
-      "id": "65660a13312211e9",
-      "source": "mainichi",
-      "source_name": "毎日新聞",
-      "title": "世界のまちかどで：ここに注目！／596 ロシア ドイツのようなロシア",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5MTZwaDNQRU95M0E4bEpuYnl4ZWNPN2RMcVFNQ1ROODJ3MjJLSkZmWGFkSUVaR2V4UWtWY2hfTjR4UVpPd0ZqOWtrR3ZXWUxfLV9oRjkyTGxEa0hFX19mZmpXQUF2ZHh6Y1hzaG8wVzUyQQ?oc=5",
-      "published": "2026-12-18T21:02:07+00:00",
-      "summary": ""
-    },
-    {
-      "id": "8f53b1169d8710fd",
-      "source": "mainichi",
-      "source_name": "毎日新聞",
-      "title": "ＮＥＷＳの窓：国際 アメリカ西部 生息区域守る 人と動物 共存への「歩道橋」",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yZmZoSkhtTDZlUVhnTTU3Y0NadnREWHBUb01STnZXbzhxM3c1TFdPdDRHdFJaWEhGdkt3NnEtSW1vc1docTF4WUppZi1nUUg4b3QwazlCbjdnMERfbFNxYmF6UjY2NlYzcVBncS0za2w2Zw?oc=5",
-      "published": "2026-12-18T21:01:50+00:00",
-      "summary": ""
-    },
-    {
-      "id": "28e1a362dfd58f17",
-      "source": "mainichi",
-      "source_name": "毎日新聞",
-      "title": "毎小ニュース：国際 国連・グテレス事務総長が最後の会見",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hbmFTdmNfc0tDX2pLR3k4anlvSmVvSzk0bGktcmpmeEFHemNFNGpxTW91dFliS3JJNUVxd01vcjdGSUdwWUZ5VnFVOWQxVGVlbEw4d3dRQjFMR1lUTU4tTEJyWmRmUUZtazlXRy1sUlFsQQ?oc=5",
-      "published": "2026-12-18T21:01:47+00:00",
-      "summary": ""
-    },
-    {
-      "id": "2815b52cf51c5697",
-      "source": "mainichi",
-      "source_name": "毎日新聞",
-      "title": "AI導入による雇用現場の異変",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kLU5UREdVbFA3TmpTWmt4M2ZvT2RBS0tDRHk0QUZZTUc5VzlXbHY5ZVphdTV3WWlwRHcwTjI3OXgxdXVvVEh6cUFBdS12aW1mdTQ3dFhFUDJMOFRZNkhpb1pqRHJnRUFXWXRxdzhkWko?oc=5",
-      "published": "2026-12-18T21:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "247b14b0b425b91f",
+      "id": "6c0aae7e73f65390",
       "source": "nhk",
       "source_name": "NHK",
-      "title": "ウクライナ ゼレンスキー大統領 “3回の停戦は間をあけず”",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94145",
-      "published": "2026-12-18T20:31:39+00:00",
-      "summary": "ロシアとウクライナが合意したクリスマスや新年にあわせた一時的な停戦について、ウクライナのゼレンスキー大統領は18日、3回の停戦を間をあけずに続け、その後も延長…"
+      "title": "トランプ政権\"ソマリア難民を国外退去対象に\" 支援団体は反発",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261220de94473",
+      "published": "2026-12-19T23:31:52+00:00",
+      "summary": "アメリカのトランプ政権は4400人を超えるアフリカのソマリアからの難民について「アメリカの外交政策に重大な悪影響を及ぼす」として国外退去の対象とすることを明ら…"
     },
     {
-      "id": "fccbe8cee31cd002",
+      "id": "060ada0df128924e",
       "source": "nhk",
       "source_name": "NHK",
-      "title": "プーチン大統領 ロシア軍兵士定員を増加 ことし5回目",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94144",
-      "published": "2026-12-18T20:18:26+00:00",
-      "summary": "ロシアのプーチン大統領は18日、軍の兵士の定員をおよそ2000人増やし、155万2700人とする大統領令に署名しました。兵士の定員増加はことしに入り5回目で、…"
+      "title": "新たな安保3文書 アメリカ国務省が声明“前向きな一歩”",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261220de94455",
+      "published": "2026-12-19T22:57:41+00:00",
+      "summary": "政府が新たな安全保障関連の3文書を決定したことについてアメリカ国務省は19日、「日米同盟を強化するうえで前向きな一歩だ」などとして歓迎する声明を出しました。"
     },
     {
-      "id": "befe87c48d1265a5",
+      "id": "12587f9e429b34d4",
       "source": "nikkei",
       "source_name": "日本経済新聞",
-      "title": "米国株の23時間取引 最新ニュースと解説",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3c205MDRmWGFEOFVGbGUtUHJEVnFtZGtyVXpVck5QNHZuRnBEOFNPZEozbVVPRG05U2R5Ty1XbTJvRWJxdzlmdVZjLUhCME5hR0lOWnFnM1A?oc=5",
-      "published": "2026-12-18T20:10:33+00:00",
+      "title": "中国で米映画「デューン 砂の惑星 PART3」上映不透明に ダライ・ラマ着想衣装影響か",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yR2FSOUJFaktDRjllLWFxcDQyWXNvSmlyNFplVy1yMC00VG5QRDBrOHFKbUtER1ljSC1BX09jX0J3R2FLdmRYeVh1bzBET2dKaXpPU1Q5UUZ3T1BCVW5PUXhnbndEOXhsQjB2VQ?oc=5",
+      "published": "2026-12-19T22:36:07+00:00",
       "summary": ""
     },
     {
-      "id": "039c7927d692be7c",
+      "id": "9134398cb12309ce",
+      "source": "mainichi",
+      "source_name": "毎日新聞",
+      "title": "セルビア軍需工場爆発 米情報機関「ロシアが関与」 米報道",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Wb0pZdUZyZjd0ejNaeEFkOWY1dFFYdlVEUE5HTHVfZWxLZ3lVSTdEX0dMNjJSOXF1VnVscW9jMTJMN0V2aU5LQ05vMGRBckhYZTJMX3lIODlnUDBvRmhJOWcwdkw1dk05?oc=5",
+      "published": "2026-12-19T22:29:42+00:00",
+      "summary": ""
+    },
+    {
+      "id": "2ac63891f63cfb83",
+      "source": "mainichi",
+      "source_name": "毎日新聞",
+      "title": "損して得取れ！ 世界に広がるQRコード、原点に囲碁と父の教え",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42Mlp1aFZhYkJBTFNzN2FaSDAxN21VWGNaUXdFTjJBclI5cDVLNmJBOGJ5SmRIczNlaGtTTFBncXNmLV9qRFRPb0hDYmlqdmhNRE5wNUloRkdMZHFoOHcyaFhEbG9NMWRG?oc=5",
+      "published": "2026-12-19T22:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "32fbc99764ef3b9f",
       "source": "nhk",
       "source_name": "NHK",
-      "title": "アメリカとの対話担うICCの新設グループに日本が参加へ",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94140",
-      "published": "2026-12-18T20:09:33+00:00",
-      "summary": "アメリカのトランプ政権がICC＝国際刑事裁判所を制裁対象とするなか、ICCの締約国がアメリカとの対話を行うため新たに設ける「コンタクトグループ」に、日本が参加…"
+      "title": "中国主導で設立「世界AI協力機構」運営開始",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261220de94443",
+      "published": "2026-12-19T21:52:26+00:00",
+      "summary": "中国が主導して設立したAIの国際的な協力組織の運営が正式に始まり、王毅外相はAIの安全を保障する枠組みなどを共同で構築する必要性を訴えました。"
     },
     {
-      "id": "be49992f47050394",
-      "source": "nikkei",
-      "source_name": "日本経済新聞",
-      "title": "米国株15時、ダウ続伸 大型ハイテクや消費関連に買い",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZMEVHOVY0SmJZLUU1RktqQUNnM3g5OHdCaVZfSGV3UWozbzVRX1FwVWNIeUZpSDlUQXFmVFRXZHdKWmJwd1FMU0duUDJPNGJtTzFGRjBHc2U4cVFuSlVzNFMtSHJZYl91c1dKbQ?oc=5",
-      "published": "2026-12-18T20:06:49+00:00",
-      "summary": ""
-    },
-    {
-      "id": "c9e7e25b5a411c8f",
-      "source": "nikkei",
-      "source_name": "日本経済新聞",
-      "title": "防衛費「契約ベース70兆円」前面、与党・米国意識し規模拡大演出",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuZkx5Rm8tOVpockRYV214Z0NMQWk5UnFSVXNzWmtTS3JISzk5cDR3MjMyblVldmFvVHVtVWxab3A1ZnF2eXNLU1BsNEVsY0JaU2ltdDR3ajhlQjYxbUdQTTNwa0FlV05ra3FBQg?oc=5",
-      "published": "2026-12-18T20:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "3fccd811b9f41b90",
-      "source": "nikkei",
-      "source_name": "日本経済新聞",
-      "title": "米国株Q&A、投資の疑問をやさしく解説 （6）〜（10）まとめ読み",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44OVVMT3Z4NjktQmVyZVkySFZ5T29DdkZfY0tfZE5Ud0FKazU3TEZ0RVJJN1duZHF0NnBQMXJyNkFjWGZTb2t6OW1LVXBEMWN4OXpKYTExTjBlYlVQcXVKenJvYXBaQ0dubThxSQ?oc=5",
-      "published": "2026-12-18T20:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "2178cd432ac67df8",
-      "source": "nikkei",
-      "source_name": "日本経済新聞",
-      "title": "欧州最強馬オンブズマンら続々来日 外国馬引き寄せるJRAの改革",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WYklLMXVVcDVRdW90QjFraVprcVhHZFVRdHRiRDVBaFhvNWY4SlZuNFV6NlVnUE1POHdfVjVvbGQ5bDhaZDF6VXkyTHp3UDh5RHZFMjlsVU90dERjRlZwWXNuWnJpYUY1VmF0Mw?oc=5",
-      "published": "2026-12-18T20:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "cbdf13f2e1e4a9d6",
-      "source": "nikkei",
-      "source_name": "日本経済新聞",
-      "title": "「米国が景気後退入りで1ドル135円」 27年プロ88人調査④",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTejYxQmJ4SUpEZlp3Zzd1aTg2eFJtVmVtNEo0N3QtdUEwaU9CcXhib0dnT3ZBYzJmdlNqMlRLbEdrOXJkU0JtcGQ5SHV1UW1Cb1R6dWwtSVpBTEZpZjdqUkhJdjBFUUQ1cjl2TGI1NHpfRG9vcjNsWUZRc3lyQQ?oc=5",
-      "published": "2026-12-18T20:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "71dbe866721b45d7",
-      "source": "nikkei",
-      "source_name": "日本経済新聞",
-      "title": "採血1回で50種類のがん検査、米国で承認 精度や過剰診断に不安も",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NVnpiVXRGbmZ4ZjIyVVFEMkI2X3BKX2NJTnZsSlpNV01KM2VGU0ZVQkYtSzU0V3FNX01rWW9rSTIxdDRHS09XTzBOSXpQZ01JUGNSUXV0MUp3bVo3emd0MndSOHptZUVwNVZ0Qg?oc=5",
-      "published": "2026-12-18T20:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "5d5f4e65585b9689",
-      "source": "yomiuri",
-      "source_name": "読売新聞",
-      "title": "米国務省 中国の発言引用「不正確」 首脳会談巡り 台湾政策「変更ない」",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kZ2NRZWtGNWxsMEVadDFuMmJ2NnV4WlBaVk51SUJGVnE5bDBFOGlRRExjRGt3ckVhTHk1eWxDYWUtOUxrSjFmRjZlYl9RWHg5SUs1eEZVNlllc3NIWVQ0SkVR?oc=5",
-      "published": "2026-12-18T20:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "2d7400e0a062f1ec",
-      "source": "yomiuri",
-      "source_name": "読売新聞",
-      "title": "［米中の行方］＜中＞ＡＩ覇権 駆け引き白熱…半導体・鉱物 互いの急所",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlVUwxU0d5RzBqUXV1Zm8wemJhTUx5cGVENHZRRnc0ZDJKTU90QXFIY3hkRlNmQ2lQQ3dKc25WTFI5VHo2Tkt0ZkRUSmhHd0tOTUhDU0hYVm4tQ2NTeHRxZ1d3?oc=5",
-      "published": "2026-12-18T20:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "24f0e7709bd11ddb",
-      "source": "yomiuri",
-      "source_name": "読売新聞",
-      "title": "韓国弾劾訴追 政権に逆風 「司法独立侵害」学生ら糾弾",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tN1hqczJtVWc5WjRuSlFhQUw1R1RMclZnandYVFZBaW1nNWVucHRDWGw1NkVaNkxqam9hdDY0NDNfbDRFLUVaSmJQbEVOZmYyZ3VOR1hMT0loYktKNXJJdC1B?oc=5",
-      "published": "2026-12-18T20:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "cf7a09b8e441d1b0",
-      "source": "yomiuri",
-      "source_name": "読売新聞",
-      "title": "家電サイバー防御 強化…有識者会議案 通信状況を監視へ",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6aERUa25vZ0pvYWdaMVNJTi1wbUJabmxmMTNiS0tRNUZZUjU2UGhWaXQwUkpvQ21ZX1JDZ1pxYmQ4bi1TbHFWel84TTVuNnJMNW5EYlZtVEIzQkZtSTl0RUdyQVI?oc=5",
-      "published": "2026-12-18T20:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "ec6c483e011c063c",
-      "source": "yomiuri",
-      "source_name": "読売新聞",
-      "title": "ベア１万５０００円以上要求へ 自動車総連、来年春闘で",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HRTZBVmRnbUdzbk90Z21IMEZ6c2F2NUdwWlhLOEloSXczbV9qaWR6dW5WSWVzekFZS1ZYQWJyU2paLS1XS3dtdnhzcTBKd3ZfYkx5SUgzaGlRbl9KOTI1c0luOUU?oc=5",
-      "published": "2026-12-18T20:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "ddfaa5d17082815e",
-      "source": "yomiuri",
-      "source_name": "読売新聞",
-      "title": "洋上風力に重点地域 政府ＧＸ戦略…省エネ設備 補助拡充",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JWFZwcEZaRWI5NEtjUTdMOUVvbFoxeWZfalNpejBzaVRCUF9WUHdmQlByWUUtRVVpbjg1TnBuYmJMR3lOeHlkbjBod25OTVRPM3ZaRTdVRkNXcHpsQ21hdzNVejA?oc=5",
-      "published": "2026-12-18T20:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "c201d3680c3096fc",
-      "source": "yomiuri",
-      "source_name": "読売新聞",
-      "title": "日韓ＥＶ 優遇除外議論…ＥＵ加盟国 部品も焦点に",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWbjBvbkRBRmZDVkJrbWt0d1Y5SlV3SThYems5SjJQdHlBQ0Y2VEhJQmNJR1VhbHBWTFU4cmdzY1RqU0ZqblNUNXk1aE9lZHYyU1hNQWZnNzZfZ3M5bHVjVm16aEw?oc=5",
-      "published": "2026-12-18T20:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "0068bb9ea4f190da",
-      "source": "nikkei",
-      "source_name": "日本経済新聞",
-      "title": "米国防総省、安保3文書改定は「正しい方向への一歩」 高市首相を支持",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzQkZxYTlBNTVhamtPb2ZfR0RfMXdvNEhpMFRyLUJkVGxBWUlOTkFLbUJPaFByQ00zYmlReHRJN1praklDYUZFSDVUZ1VwTFpvbTR1MTVTQUZnLVg4bFMyZGU3SjZBaFRVNmZ0YQ?oc=5",
-      "published": "2026-12-18T19:51:53+00:00",
-      "summary": ""
-    },
-    {
-      "id": "de261561ba9b3883",
-      "source": "nikkei",
-      "source_name": "日本経済新聞",
-      "title": "ロンドン株18日 続伸 石油株が買い優勢 米国株の堅調推移も支え",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGOXU3Q0Z1czZaMUxtV09FdkE1TDUwaXR2UHgtZldvaW5yWDZibVljTmdhN2hUQTFQVGoyM0NsM0RFM3NXanM1Si1Ua0l3Q1ptcVlwZDBHR3ZMQ2dyWklyZ0VOcTBJNWgwY2kyWg?oc=5",
-      "published": "2026-12-18T19:07:19+00:00",
-      "summary": ""
-    },
-    {
-      "id": "656bd68c062758d5",
+      "id": "2c1d636730247a50",
       "source": "mainichi",
       "source_name": "毎日新聞",
-      "title": "米中：台湾巡るトランプ氏発言 「中国発表、不正確」 米当局指摘",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xcjVmNjNUVE83bWxheHN0QUZGajU1NGUzTTUwUERjc21wc1FNUkswOHRRVGZxQWN2SUlTdmE4VVNYUVRKWVJHTE9qVkdrUUQwakdneVZfeTJnNVNiVmdWMm5PcUhXT2lY?oc=5",
-      "published": "2026-12-18T17:02:00+00:00",
+      "title": "米中露首脳会談で蚊帳の外 欧州に広がる危機感",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LMXI2U3kwQlR0V0stckJ0NzlpclNsOTh1elVWeGFfbjFRM183UHBjTkNRNTVwNHRuaWVlRHl4RjlHM3ZseVBRVHo4bHJaekVsdFBDVHpWdkhSME9NeHdXNlVHTDZlYkxYakFCQWVqNU5JWGVsT0RZVFlEMGtES28?oc=5",
+      "published": "2026-12-19T21:30:00+00:00",
       "summary": ""
     },
     {
-      "id": "f75f788b40fedfce",
-      "source": "mainichi",
-      "source_name": "毎日新聞",
-      "title": "米国：大統領拒否権覆す 富豪資料公開法 米議会再可決",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZUGs1cnZLaC14OWE1eXBZcjcxbVc2TFFMYlg3QllaTnpwYktQQUl6dTZBY09WWk8xN3VFX2tUTFI5NXZXRlctUFAyYmtTU3lQc19MdG9GLTg0X2xVeGZSYl9MNTJLRWpr?oc=5",
-      "published": "2026-12-18T17:01:59+00:00",
-      "summary": ""
-    },
-    {
-      "id": "a45cc7a203824bdf",
-      "source": "mainichi",
-      "source_name": "毎日新聞",
-      "title": "台湾：エヌビディア製チップ 中国へ密輸、摘発 台湾当局",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTbDlmOEJEcWtTY0pPMkxpaXJpYmNKM3c0ZjNmSUk3TVlDelhzSVo2SS1wNlBFWVNGZnllXzN3ZlEyZ2hkMTBBWnJfV1RudFgteE1zQkZhV0JnTVN0d1JMQk1veElVQk5r?oc=5",
-      "published": "2026-12-18T17:01:58+00:00",
-      "summary": ""
-    },
-    {
-      "id": "34f862f9cac719d6",
-      "source": "mainichi",
-      "source_name": "毎日新聞",
-      "title": "米国：米72年ぶりに移民流出超過",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05UDZmeDZkVEJDd1BtWVNfQTJzUElJN3FKN1Z1eFlWZV9OYkFYNER5dWxPUUVSdUUzQU1VdGhxUWxjdDJtMV9OMU9mc2ZIYmxvYUJVa0VIQVNFanAyeV9DNjRYNHdRR1gw?oc=5",
-      "published": "2026-12-18T17:01:58+00:00",
-      "summary": ""
-    },
-    {
-      "id": "bb326710b6735f7c",
-      "source": "mainichi",
-      "source_name": "毎日新聞",
-      "title": "ＥＵ：欧州のEV優遇対象 日本は部品のみか",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMeTUtYkg3Sks0aDlnVUFTdllPV1ZONExCRkNDR21wUzFaX2s3Q2hxZUZ0dUtSV0NDdXZOZGtlV19WZnNlcnZPNmZRLUgtVzVFOE10LVZNOEFiSlVfcGxCZ2ZjUk1ZNW41?oc=5",
-      "published": "2026-12-18T17:01:14+00:00",
-      "summary": ""
-    },
-    {
-      "id": "c19c0ec3d05c5aaf",
+      "id": "235f508f314e159a",
       "source": "nhk",
       "source_name": "NHK",
-      "title": "クリミアの橋に再び攻撃 鉄道が一時運転見合わせ",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261218de94035",
-      "published": "2026-12-18T15:30:35+00:00",
-      "summary": "ロシアが一方的に併合したウクライナ南部のクリミアで戦略的に重要とする橋に対し、ウクライナ軍は攻撃を強めています。"
+      "title": "黒海で無人機が商船3隻を攻撃 ルーマニア大統領がロシアを非難",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261220de94441",
+      "published": "2026-12-19T21:11:30+00:00",
+      "summary": "ルーマニア沖の黒海であわせて3隻の商船が無人機による攻撃を受け、1人が行方不明になっていて、ルーマニアの大統領はロシアによる攻撃だったとして非難しました。"
     },
     {
-      "id": "6139f52c3393ee99",
+      "id": "5c5d6a06ff4dc89a",
       "source": "asahi",
       "source_name": "朝日新聞",
-      "title": "安保3文書閣議決定、国際社会は大転換をどう見た 歓迎や警戒感も",
-      "url": "https://www.asahi.com/articles/ASVDL3HGWVDLUHBI01PM.html?ref=rss",
-      "published": "2026-12-18T15:14:46+00:00",
+      "title": "関西財界、20日から訪中団を派遣 日中関係先行きの好例になるか",
+      "url": "https://www.asahi.com/articles/ASVDL15NYVDLPLFA00CM.html?ref=rss",
+      "published": "2026-12-19T21:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "119d4b1acca55057",
+      "source": "mainichi",
+      "source_name": "毎日新聞",
+      "title": "NYの中国系男性暴行死はヘイトか 平野啓一郎さんが考えたこと",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Kc01TaUJwd0d0WlhDejF3VXFrQ1BfNndfZkZXX3dIZTRNNWFoWHBZUG8tWmVyRTlERE1UUWR5dWFnQ3hZazJHQnVTZ0V3ZEwxOHZnVWFYWlVSckRqM2psSGpnQXVrR3N1?oc=5",
+      "published": "2026-12-19T21:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "95f6da8d39d8d464",
+      "source": "nikkei",
+      "source_name": "日本経済新聞",
+      "title": "福岡国際マラソン中止、走れぬ無念と選手の再挑戦を願う（鏑木毅）",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UeVhLWkxmUllra0FSQnp3V0ZuS1Y0Z3JCNFlLNXNpQXBKRGNkSC1xSnF6UlhpTGFORVJBSVZBVTdlYndJc296ZU1xaTJNYlNTNDJnenN4bDl6UE9WXy1uM0trYlNrQlkweXJrMA?oc=5",
+      "published": "2026-12-19T20:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "77e08e2d3a2a74a4",
+      "source": "nikkei",
+      "source_name": "日本経済新聞",
+      "title": "金正男氏殺害から10年、事件現場のマレーシアの国際空港は今",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBackRhc2RRRHVGZVlabUswSmVIOHM4ZFl3Uk8yTUgwS1ZudlNUcVhRVkRxcHJEQzVPekUtSmpOUWJBX3JVYXlJaTFkcTAwNDZWTzExbEVhUlhMVGhqT2VTalV4V1EyMVFCZkJaSw?oc=5",
+      "published": "2026-12-19T20:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "c21008ebdcb3113e",
+      "source": "yomiuri",
+      "source_name": "読売新聞",
+      "title": "［あすへの考］米とテック企業 危うい「融合」…経済部次長 小林泰明",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZSkhWR0RIaWlwMDNrenNaQnlBN1R1dm1sX0xvUXp5MmtaV0dkQUVPUVY5UHBvVkROOE51OENyZTI3dm5KaE5leFRjR1IybFU4R3JMYzd2Tk43cm9IdWRmMWQ3cnA?oc=5",
+      "published": "2026-12-19T20:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "317837025faa401d",
+      "source": "yomiuri",
+      "source_name": "読売新聞",
+      "title": "韓国、米投資圧力に直面 首脳会談 半導体など協議へ",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VZjh6MktZbS1zajIyeURER25vSHlTYk9rN3pPME5MRWJVNUFPTTNfbzVkU1JHcEdOSTljeV9mYU5HWVNXSG84ZDZ1QmJUOWtEZDBocjVJQ1dCSHJCc1g5UDBR?oc=5",
+      "published": "2026-12-19T20:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "13c43d60a1b19d4b",
+      "source": "yomiuri",
+      "source_name": "読売新聞",
+      "title": "ラピダス・ノエトラに１・９兆円 来年度予算 国産半導体・ＡＩ支援",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3TDhaTm9PcjhReVRqaTJOUkhPNkZCVHpFTW1wS0FaVVZfVDZZR1VMMHJ3VnhVS3RIdWlNa2dFTHdvWEZMZUhZWVBicm5ldkRQcy16SEdJNGU3UVIza3JScmRIOTY?oc=5",
+      "published": "2026-12-19T20:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "a2425152d5ddc016",
+      "source": "yomiuri",
+      "source_name": "読売新聞",
+      "title": "［ワールドビュー］米国危うい資源外交…アジア総局長 水野哲也",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91UHk4R1MwdnZHRjNaRUloRnBFa1cyeHBoOG1OazJubzF5QlE4Tkd4NjJxcjJBbmZMaS1PY08xRGZCVjRacWtzZWRQWHNtYXo4bzlLdEdFUkZ2ak1FSUM5SjNB?oc=5",
+      "published": "2026-12-19T20:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "0ff0ff8af76e2907",
+      "source": "yomiuri",
+      "source_name": "読売新聞",
+      "title": "［米中の行方］＜下＞台湾問題 縮まぬ距離…「トランプ発言」駆け引き",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YYnlFOGg3UThYbWMwdXExQ0JPdmJINy1YNjlmcHAwUlkyRGFVby1sWUgxOU9rbzJIYUY3V1dnRjVkblExeENhb3BkQWY3WllIQmdCd1NVUk1mb01VYmlodXB3?oc=5",
+      "published": "2026-12-19T20:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "c7f3f61820842c27",
+      "source": "nikkei",
+      "source_name": "日本経済新聞",
+      "title": "2027年、激動の中国経済を読む",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Cd25xWldPZ2lKNXZnZlZoMkNoVHhVQmdIZndwaEFNVVY3TTJ4dlVSTW9HN0dNZzhRUWFCU0ZvMzZVTjlNWmVLeE9hYXJDZExjcEgyS08wT0M0UQ?oc=5",
+      "published": "2026-12-19T19:37:56+00:00",
+      "summary": ""
+    },
+    {
+      "id": "46d0c0baf0842e90",
+      "source": "mainichi",
+      "source_name": "毎日新聞",
+      "title": "時代の風：世界に蔓延る「本音党の人」 多様性社会への不安利用＝多和田葉子・作家",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkbGNZeVZ4aHNCcVJMZ0pkd3BhS0c2T0JIdkVPUC1QUUtvLXZWLUtXcXU3eFBMb1drMlI1bnJuV0hRVWlHU012X0c5c1N3d1BSbVJvb1BPaE5CSXlnNlhOR2RqRFQzOGVI?oc=5",
+      "published": "2026-12-19T17:02:33+00:00",
+      "summary": ""
+    },
+    {
+      "id": "4926d31fabc84678",
+      "source": "mainichi",
+      "source_name": "毎日新聞",
+      "title": "「デューン 砂の惑星PART3」 中国上映中止の危機！？",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnaWstdUpmWk5HLXlBQ2JzejZTR2tiQTlfN3ZDRGsxZlY1aTczX2VqUUNNZlQtTW1kczlWeG9UOUhBZDlqWG56QnlMY19mLVh5VlROT2VpbDNxVnk3a2p6S2RDZ3FPRWpS?oc=5",
+      "published": "2026-12-19T17:02:26+00:00",
+      "summary": ""
+    },
+    {
+      "id": "75dd8e9333425c8e",
+      "source": "mainichi",
+      "source_name": "毎日新聞",
+      "title": "中東情勢：レバノンPKO、来年まで「継続」",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Jako2ZlcweGZ2OEYwSTBJUmJxZXRqVzlDTVIwU3p5SlFDR0JBMDJWczBPM3hyWGpIblQ0MUZqT09pRDNRYlpyeHhVUWt1UTFPSHBOUjNyaHA3LUxDVXJ4Uk1aLXN5VXpX?oc=5",
+      "published": "2026-12-19T17:02:21+00:00",
+      "summary": ""
+    },
+    {
+      "id": "0601c3dce80f6d5e",
+      "source": "mainichi",
+      "source_name": "毎日新聞",
+      "title": "テラ・クライシス：識者に聞く 抗菌薬「脱中国」に限界 相良祥之・地経学研究所主任研究員",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wRExRTTBwRlY1YlhfQVA3NzEzYzU1OVU5M1p0Q1liOWh3bUJRTkpaT1l4VUZ5WTk4dDd1YS1sWmVUQXRTVXJySV9rVzFxbHUxeG50WmZSbVYxMDNGcXBUVDlvT0txc1o4?oc=5",
+      "published": "2026-12-19T17:02:04+00:00",
+      "summary": ""
+    },
+    {
+      "id": "870e5c299f28fbb7",
+      "source": "mainichi",
+      "source_name": "毎日新聞",
+      "title": "米国：日本3社に禁輸措置 米リスト追加 「半導体流出関与」",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YNzBfYVlmTFlBMU9qVHA3emY0Zk5DdHpFcUpMbXcyZGxCcm5QaE9WOFFuUFdtVnNQQ1ZwRHAtYTctNEJBalVIalV6QXpxb1JDR0NrNnBnUzFxY2g4M3VfV1hhaWNFc2JO?oc=5",
+      "published": "2026-12-19T17:01:59+00:00",
+      "summary": ""
+    },
+    {
+      "id": "c075d318e0bed4f3",
+      "source": "nikkei",
+      "source_name": "日本経済新聞",
+      "title": "[FT]中国への半導体密輸、欧州経由が浮上",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzdkNZUGZ4OTdUcTlVdF8tb2pPcFBJeW1WWmFmdU01UGJtd2pLYnBHSjU1VnBEWWgtZ09JZjY1OVdSOWtuNXhxUlcxYmx3RHNNdHpWc3FuRjlyeWUwbDROek1YR1JHVGFVVnpDNw?oc=5",
+      "published": "2026-12-19T17:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "016c81b14f2802f0",
+      "source": "nikkei",
+      "source_name": "日本経済新聞",
+      "title": "車部品大手「最後の大市場」インドに攻勢 過当競争の中国から逃避",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Gb3VjaE1VWUpNa3cwVW8tME1qQXlYUEswQWh1NUpGbXJJc2ExVFRoVmZSNHJOMl9uTjFNTklMY0ZBY0hWdG5nQmNDZklNd2w4NmNPaUdmeXdNaVlYek9sTm5DOHJQMWltUFpEQg?oc=5",
+      "published": "2026-12-19T17:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "bd4bbfcb0e4933c9",
+      "source": "mainichi",
+      "source_name": "毎日新聞",
+      "title": "ワールドウオッチ：中国BYDがインドネシア進出2年で電動車出荷台数トップに 石黒咲紀",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SZUxpV3doMjZuTUdMcVBIZlhBcHlxcTM2V3BKRkkzZnZEMHRnWGV4M1BENHRVLUlIQ1c5VkctcFZGTmxCaXZHS3BoYS1zS0J1b3VLUWUyZ3F4elJTVXA3czBTakpoaGtaMjJMUDBaRWtTU3VBbnJRb01TbmUtRFk?oc=5",
+      "published": "2026-12-19T15:01:13+00:00",
+      "summary": ""
+    },
+    {
+      "id": "8c0e2946c1b49ecf",
+      "source": "nikkei",
+      "source_name": "日本経済新聞",
+      "title": "中国主導のAI国際組織が始動 ロシア・パキスタンなど参加",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lSmRrQlQwOXpsbVNRQ0VDa2Q2LWZLSjFjQWhZOTJJMnhrUVpQaTI2ZkV6Y2xwNkxmT1R6Wk8zdW5NTklMV2ZvZ2lQZm12ZDRieWlVNGdVTlhBZEN0QUloaVgtajBEZDFqd291cQ?oc=5",
+      "published": "2026-12-19T13:33:38+00:00",
+      "summary": ""
+    },
+    {
+      "id": "dfd95f5f18877c13",
+      "source": "yomiuri",
+      "source_name": "読売新聞",
+      "title": "映画「デューン 砂の惑星ＰＡＲＴ３」、中国での先行上映中止…ダライ・ラマの衣服から衣装着想とのインタビュー影響か",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBITGxKVGoxcU8wOEpJQUV1bXNBMnZValhlLTNXdm5ZdlVWQlZOMzhyV0pobkJGc01odndPWHNEeC1LclctRENwekVZVWg5MDdrQXZBWkd6bkZPMjkxQk5pd0NR?oc=5",
+      "published": "2026-12-19T11:53:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "20141b643f7fbcdb",
+      "source": "mainichi",
+      "source_name": "毎日新聞",
+      "title": "男性優位続く欧州中銀に「遺憾」 2月退任のラガルド総裁が苦言",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MbWpUa0FlTTNYZEp2RllibVJVX1NsUEFFYzdOYzRMMU40cXQ0Q3BFUXBSOExucXpna0JwVC1rNWVodExqRFR2a1F1ZTRNX0lKZFZaSGlnU2lhRm5Na0o0QU4xTDRkUE9T?oc=5",
+      "published": "2026-12-19T11:49:51+00:00",
+      "summary": ""
+    },
+    {
+      "id": "14a7f910c9e8fd37",
+      "source": "mainichi",
+      "source_name": "毎日新聞",
+      "title": "激動期の安保：財源、母港… 原潜導入は課題山積 議論の裏に「目覚めた」中国",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JYVhVOXRnTE10ak0xWGFjNVNzUXExUWR0cmZGMTBBaDJJMWg2MVZEbzZ2SC1zZWF3UWd2akxnWllmQjlFM2lVVjZjV3RtYm9XYy1OSEtpb2Z6TExJSG94a3hnS2k3Zm1l?oc=5",
+      "published": "2026-12-19T10:58:35+00:00",
+      "summary": ""
+    },
+    {
+      "id": "4aa4cc48b346f901",
+      "source": "nhk",
+      "source_name": "NHK",
+      "title": "米商務省 AI関連日本企業3社などを輸出規制対象に追加",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94380",
+      "published": "2026-12-19T10:58:00+00:00",
+      "summary": "アメリカ商務省は、先端半導体の流出に関与したなどとしてAI関連の事業を手がける日本企業3社を含む、47の法人や個人を輸出規制の対象に追加したと明らかにしました。"
+    },
+    {
+      "id": "2035686fde4c442d",
+      "source": "yomiuri",
+      "source_name": "読売新聞",
+      "title": "ゼレンスキー大統領、一時停戦延長を米側に打診…恒久的停戦へ機運醸成図る",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IWUxuTDV4WF9iUC1QZno2dElHSE9RWkJHV19IWlA1RE5CN2ZxMV9qZEw3X3F5N25BNzhuUkdQVGdjZ0dVVzl1c1ZpenZodVBYTldBLXNvNVhjclJ0V2xseTl3?oc=5",
+      "published": "2026-12-19T10:32:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "a6660159e1fbbb72",
+      "source": "yomiuri",
+      "source_name": "読売新聞",
+      "title": "ゼレンスキー氏のライバルと目されるウクライナの駐英大使、辞表提出…次期大統領選挙を意識か",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjZ2RaVDZ0SDA3TGFBNnJsSjZiSUNhRnVwOWNmcnduX0tnZ3BfWXdzMV8tY3FaN0EzNjZIYVJvUEVJX3pxS2JhMFpDQkJPenJGWHkwRE1UbmZPTllPZVVuYjFR?oc=5",
+      "published": "2026-12-19T09:57:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "9eb26330a8959136",
+      "source": "yomiuri",
+      "source_name": "読売新聞",
+      "title": "アンソロピック、対話型ＡＩ「クロード」使ったＡＩ研究開発制限へ…自己改善繰り返し制御不能になる事態防ぐ",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5McFNSTUpZcWxRNVlSNWk0Sm52LV9EUjJQUFJncWNZMWJPLXc4RXBVSlpYVG03OFlaUm8ycFJkYUhvZW9na3NEZmpqYzJYd3Zqd0loMUhKemhFUExVa1JKOEtYVE4?oc=5",
+      "published": "2026-12-19T09:51:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "ff4e58a79350693c",
+      "source": "nhk",
+      "source_name": "NHK",
+      "title": "蓮池薫さん講演「拉致問題を風化させない」世論の後押し求める",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94354",
+      "published": "2026-12-19T09:19:00+00:00",
+      "summary": "北朝鮮に拉致されその後、帰国を果たした蓮池薫さんが鳥取県で講演し、「拉致問題を風化させないという思いを共有してほしい」と話し被害者の帰国に向けた世論の後押しを…"
+    },
+    {
+      "id": "8e6315dad08b82e1",
+      "source": "asahi",
+      "source_name": "朝日新聞",
+      "title": "貿易赤字に不満、在韓米軍の撤退示唆 トランプ氏、米朝対話なお意欲",
+      "url": "https://www.asahi.com/articles/ASVDM2QQ5VDMUHBI018M.html?ref=rss",
+      "published": "2026-12-19T08:45:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "9e9da04055edd640",
+      "source": "nhk",
+      "source_name": "NHK",
+      "title": "日本と中央アジアの法相らが初会合 法の支配など維持で一致",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94294",
+      "published": "2026-12-19T07:18:00+00:00",
+      "summary": "日本と中央アジア5か国の法務大臣らによる初めての会合が都内で開かれ、法務・司法分野での協力関係を強化することを通じて、法の支配や基本的人権の尊重といった共有の…"
+    },
+    {
+      "id": "09501cb681e3fbce",
+      "source": "yomiuri",
+      "source_name": "読売新聞",
+      "title": "コストコ南アルプス倉庫店の北側、国内有数の「ブックミュージアム」を含む商業施設計画が中止に",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54VUNZdnMyN3VzMUZ1T0UwR0xSVFBGYkRPSGNTM1lzTU5TbFlxUjNaVVBaYVZkRC1Rc0dUVkpSMWZGbXJscFFfSHRaOEo1N3NHclZnUzI0dmFVRVg5X2JxME9QcU4?oc=5",
+      "published": "2026-12-19T06:30:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "dcf4a9f486cfc39b",
+      "source": "nhk",
+      "source_name": "NHK",
+      "title": "トランプ大統領 韓国への貿易赤字など不満 “在韓米軍撤退も”",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94207",
+      "published": "2026-12-19T06:11:48+00:00",
+      "summary": "アメリカのトランプ大統領は韓国のイ・ジェミョン（李在明）大統領と会談し、韓国に対するアメリカの貿易赤字などに不満を示した上で、韓国に駐留するアメリカ軍について…"
+    },
+    {
+      "id": "f70fc85254c776bd",
+      "source": "asahi",
+      "source_name": "朝日新聞",
+      "title": "ニューズウィークがオープンAI提訴 記事利用めぐり初の集団訴訟か",
+      "url": "https://www.asahi.com/articles/ASVDM151BVDMUHBI017M.html?ref=rss",
+      "published": "2026-12-19T06:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "aaad17c5a00879db",
+      "source": "yomiuri",
+      "source_name": "読売新聞",
+      "title": "国産の先端半導体「ラピダス」とＡＩ開発「ノエトラ」、政府が２７年度予算で１兆９０００億円計上へ",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sWGd1S2tIWWlWMWI5TnVSWlppd3dlOWxBcXZTeHlVejdBdXZoMFJfVHdVSk9CaG1hTGhVZkRsYk01RjJZRWoxT2x5Wng4dkVlNWRCTlZZUE5BNUpKYVZNWVJRZlQ?oc=5",
+      "published": "2026-12-19T06:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "34c4c337ed218cc3",
+      "source": "nikkei",
+      "source_name": "日本経済新聞",
+      "title": "ファーウェイ参画の中国高級車、2万台リコール ブレーキペダルに欠陥",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLZ0hrTmhtSW1fV0wyYzJNZVcyQnE5ajgzRkZLRzNTdGhKdEFCVjlWSXlNWGxrSFZXdnI1dDI2OEV6NUpLcFVSSmVJNEhpNHBUYThqVWxOdUhocG43YkdnbXZKd0NtR2tzQWdrRw?oc=5",
+      "published": "2026-12-19T05:10:18+00:00",
+      "summary": ""
+    },
+    {
+      "id": "b296d89bba7dc117",
+      "source": "asahi",
+      "source_name": "朝日新聞",
+      "title": "韓国、国家情報院長に康錦実氏を任命 米韓情報協力の立て直し図る",
+      "url": "https://www.asahi.com/articles/ASVDM0QXCVDMUHBI00QM.html?ref=rss",
+      "published": "2026-12-19T04:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "0407783f7ce738a8",
+      "source": "asahi",
+      "source_name": "朝日新聞",
+      "title": "米商務省、日本企業3社を輸出規制対象に AI半導体の流出に関与か",
+      "url": "https://www.asahi.com/articles/ASVDM1104VDMUHBI013M.html?ref=rss",
+      "published": "2026-12-19T03:34:57+00:00",
+      "summary": ""
+    },
+    {
+      "id": "b58a1716911899cb",
+      "source": "nhk",
+      "source_name": "NHK",
+      "title": "北朝鮮 党の重要会議始まる 核戦力強化など協議",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261219de94204",
+      "published": "2026-12-19T03:06:00+00:00",
+      "summary": "北朝鮮の朝鮮労働党の重要会議、中央委員会総会がキム・ジョンウン（金正恩）総書記の出席のもと、18日始まり、核戦力の強化に向けた追加措置などが協議される見込みで…"
+    },
+    {
+      "id": "f52258c8440d4130",
+      "source": "asahi",
+      "source_name": "朝日新聞",
+      "title": "米韓首脳会談で逆に深まった溝 在韓米軍撤収に言及、原潜協議も空転",
+      "url": "https://www.asahi.com/articles/ASVDM0HHWVDMUHBI02BM.html?ref=rss",
+      "published": "2026-12-19T03:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "27c2ff0c2a47fdbf",
+      "source": "asahi",
+      "source_name": "朝日新聞",
+      "title": "国連レバノン軍が段階的撤収へ 安保理可決、年末で任期終了",
+      "url": "https://www.asahi.com/articles/ASVDM0HZ1VDMUHBI012M.html?ref=rss",
+      "published": "2026-12-19T02:26:38+00:00",
       "summary": ""
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T13:07:38+09:00",
+  "updated_at": "2026-12-30T11:27:13+09:00",
   "sources": [
     {
       "id": "nikkei",
@@ -31,453 +31,453 @@
   },
   "items": [
     {
-      "id": "cc1d2884847293c6",
-      "source": "nikkei",
-      "source_name": "日本経済新聞",
-      "title": "中国・王毅外相、米国のキューバ攻撃に反対 「国際法に公然と違反」",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oeU9mSy0wbW9iOVJJYUQ2bDc4Yi1TTjlWbkVSYnc1ZHVPdHBaTGZURzJTWHJoT0U0TEhoQW5ybzhOVVUzNWF6c2ZVUFhnQnRZbDRRZGhBTnktcFZCbkNLb21CX0gydVdyNUxOVg?oc=5",
-      "published": "2026-12-29T04:01:40+00:00",
-      "summary": ""
-    },
-    {
-      "id": "2bac5d0ada0b6a07",
-      "source": "mainichi",
-      "source_name": "毎日新聞",
-      "title": "トランプ政権：キューバは「第2のベネズエラ」となるか 専門家が指摘する違い",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iOGZFLUM1TmFIc0NiSm5ad3k1MUotOUZRLWdoY1JucFhaTW5JenhDU25LOFBydUpVUHFGbkgyRi1EUmktVlZGZ2FlbHI2X1lMbjRnUXFkZHRkU3JwOEVQQ3paaVdWQ0di?oc=5",
-      "published": "2026-12-29T03:34:45+00:00",
-      "summary": ""
-    },
-    {
-      "id": "d2bb05412edef46c",
+      "id": "064594df059688b8",
       "source": "asahi",
       "source_name": "朝日新聞",
-      "title": "攻撃後のキューバ、米大使館前で数千人が抗議 米マイアミでは歓喜も",
-      "url": "https://www.asahi.com/articles/ASVDY0V8BVDYUHBI00RM.html?ref=rss",
-      "published": "2026-12-29T03:30:00+00:00",
+      "title": "3万円のドローンが米国の「脅威」？ キューバ攻撃の根拠に懐疑論",
+      "url": "https://www.asahi.com/articles/ASVDZ0GSKVDZUHBI001M.html?ref=rss",
+      "published": "2026-12-30T02:02:35+00:00",
       "summary": ""
     },
     {
-      "id": "30be42964bba1ced",
+      "id": "0415a994770b11c2",
+      "source": "nikkei",
+      "source_name": "日本経済新聞",
+      "title": "米国、27年以降もAI投資支えに2%成長 GDPで中国の接近許さず",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wMDlmWVRJb0lhcEFudXM2RVZDVlM1MGRlU3cwNFBRT0EzTVFWUlIzUGZHWldOMlZCV3R2NExlWUtGbzU2ZVdsM1FaWWdad214SmRCWEV6TUJJd2NMUGdiUjRaZHR4ZjVJdWNqdw?oc=5",
+      "published": "2026-12-30T02:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "1f0d3f9130943d3b",
+      "source": "asahi",
+      "source_name": "朝日新聞",
+      "title": "韓国議員の回顧録が映す「政治と外交」 北朝鮮核問題、続く危うさ",
+      "url": "https://www.asahi.com/articles/ASVDS7R9CVDSUHBI00SM.html?ref=rss",
+      "published": "2026-12-30T02:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "a2b914a597a8c94a",
       "source": "mainichi",
       "source_name": "毎日新聞",
-      "title": "WSJ日本版：中国車メーカーのEU関税回避策：スペインでEV生産",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aa1cwTG1SYmE0YmNuVXExU3NseS1PYTFsS3lEdTc1RDRuTUhRYmFTdHJka09LNEw5RmRsMDg3NF9MblZXU1FRZnNPMnBhTG5GemUxS3pPa3FKNGd3SERFZDdiMFFXUjl6?oc=5",
-      "published": "2026-12-29T03:23:00+00:00",
+      "title": "米国で培った「負けん気」 アメフト経て花園へ 報徳学園・林",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yeGpLWVk5MUdKTkg4SlNrbkpxMy1ncWRlU2R3VDVVRmQ2c2VPdm5tUDlmUTRIWkd3NEhKQnpCTVhkX2pQZ0xGTGktbmFzM3hjcl91elpHTkVudmJ5Njdvekl6aTlGeEJH?oc=5",
+      "published": "2026-12-30T02:00:00+00:00",
       "summary": ""
     },
     {
-      "id": "a012fe0245c2b8d9",
-      "source": "yomiuri",
-      "source_name": "読売新聞",
-      "title": "ハウステンボス、来年２月に２年ぶり値上げ…入場料金と年間パスポート",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwek9UYzBjZkRvQlBpeTNIS1FkQnlYQTJNOHlZemFreHdacS1aeTVqYjdyVGlPZS1GcktmN0xlYTJXTWZBaEtCQzFmazJnOVpUcVNZNG1mY0ttVmhHN3A0QUtleTY?oc=5",
-      "published": "2026-12-29T03:10:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "bbfd102548f4f945",
-      "source": "yomiuri",
-      "source_name": "読売新聞",
-      "title": "日経平均、午前の終値は６１６円高の６万５６３円…「キューバ攻撃の影響は限定的」との見方",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JRWp4NzZtT3pPQVdwUUVEeFllOE9ISkpIc1drc05VYnItZFk2WVBxTFdBdTRSdF9DdlBGaW9UanplR3BSNDZ0Q2EyVi1QekNrS0Mtb1B1T2gwM1psR2U2RzZWX3U?oc=5",
-      "published": "2026-12-29T02:47:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "0b7a605f175f1601",
-      "source": "mainichi",
-      "source_name": "毎日新聞",
-      "title": "個性豊かな4コマ漫画が並ぶ 北九州国際漫画大賞の受賞作を展示",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvWVBJeHA3YW5DdmVmVGFQbmdDc25fS3F3M1I4eVJEYTYyeUlzMWRxVzVNdDBSY0szRWxxX2o4TEFpdnFSRGxwZHlPQ3hjNTZTQXk5c3pxU0dxOTFkdFJDOWpOVmVPNXlm?oc=5",
-      "published": "2026-12-29T02:45:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "da48b8586a5ad3f2",
+      "id": "5e71cf0a0e48be68",
       "source": "nhk",
       "source_name": "NHK",
-      "title": "米がキューバ攻撃“脅威”主張 キューバは否定 攻撃正当性は？",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99152",
-      "published": "2026-12-29T02:39:00+00:00",
-      "summary": "キューバを攻撃したアメリカのトランプ政権は、攻撃の根拠を説明する資料を公表し、キューバの無人機がアメリカ本土への直接の軍事的脅威になると主張しました。これにつ…"
+      "title": "ウクライナ軍「2027年はクリミアのロシア軍を徹底的に弱体化」",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261230de99398",
+      "published": "2026-12-30T01:13:35+00:00",
+      "summary": "ウクライナ軍の主力となっている無人機部隊の司令官が会見を開き、来年の主要な作戦目標として、ロシアが軍事拠点化を進めてきたウクライナ南部のクリミア半島をあげまし…"
     },
     {
-      "id": "b346ae626d57975c",
-      "source": "mainichi",
-      "source_name": "毎日新聞",
-      "title": "キューバ攻撃に「西半球」賛否 トランプ氏の「決意」支持の国も",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tbVU0QXVUd3ZxQXpqZi0xZ1FXUjE2TGRLeVhaN2pma3ZSbGd0aHBOT2czMUh2UVpYTE5GWFBLQXdfbzd6WjM0eEgyZVJRQ3NONkFfMXdYM1V0OTN4Q3YtZFJFM3ZFTEpf?oc=5",
-      "published": "2026-12-29T02:38:56+00:00",
-      "summary": ""
-    },
-    {
-      "id": "b46f6b771ac59afc",
-      "source": "asahi",
-      "source_name": "朝日新聞",
-      "title": "キューバ攻撃、今後のシナリオは トランプ氏の理想と避けたいケース",
-      "url": "https://www.asahi.com/articles/ASVDY00K1VDYUHBI009M.html?ref=rss",
-      "published": "2026-12-29T02:30:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "3bf2ba097cd763d7",
-      "source": "yomiuri",
-      "source_name": "読売新聞",
-      "title": "ＴＯＴＯ、携帯ウォシュレットを３０年ぶりフルモデルチェンジ…手のひらサイズに",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DUnV0VFVGN0RGUVFjNW04UlljOXVpYmpFczlnRnd3S3dxNXJBRkw3WkZqcDQ5LUVtQWRKdG5TMnp3M0RfUm91bkZsVHRaeE82dEYxOEVTazA5ZkdkN3RIcVNodmw?oc=5",
-      "published": "2026-12-29T02:09:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "560ad1469080b1ed",
-      "source": "mainichi",
-      "source_name": "毎日新聞",
-      "title": "コムドット・やまと『命の燃やし方』と『世界の果てのカフェ』、2026年売れた「生き方」を問う本2冊［オリコンBiZトーク］",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41MEF4WktpU3RjNHl3dmVGNDNVcGdXTWJ6WGM3bzlxeE9BMlF1UnRGdy1MbmZ4ejE3Q3RveW5iR2MzS18xZElJSDJicnpkSDFpa1U0UVhjTXVrQnJCTkxHVkR0eXlYeE1L?oc=5",
-      "published": "2026-12-29T02:08:35+00:00",
-      "summary": ""
-    },
-    {
-      "id": "c5a1a299bc9dd9ad",
+      "id": "b2db9e4d0d8a67ab",
       "source": "nikkei",
       "source_name": "日本経済新聞",
-      "title": "米のキューバ攻撃、国際法上の問題は？ 識者「自衛権の要件満たさず」",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yeG03azJEejhnajNLOUNQSDJScEE5aFFMUjBxX2lWUUt2ZzQzc01jMG5STHpCSHlGUVhPLVAtNkF0M2FWaVk2Z3NQNXpUZ2dwcWF1UFZrSmNfVVN6Vm5xQWtkRS1BOFhkWUlqbw?oc=5",
-      "published": "2026-12-29T02:00:00+00:00",
+      "title": "マイクロン・テクノロジー、クラウドストライク・ホールディングス 海外市場ビュー&米国株ピックアップ（12月30日）",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6S0J1aVo3OGw2T2pOaHpKcUdPdVJrZ2Robi1jMUhxMUY1djJ1c1UzRFFjVVRiSVdsSVlwMzlTdGxoUUJiZUw5WTB4VDRqSzhDVHhEUFBNMGhvaDZyTnZTLXlUWkFoN0ViSVhWTlNLZ2Etd1JwanlLdERiekxqQQ?oc=5",
+      "published": "2026-12-30T01:11:09+00:00",
       "summary": ""
     },
     {
-      "id": "04746bfeb69da483",
+      "id": "79163e20a4cceefb",
+      "source": "nikkei",
+      "source_name": "日本経済新聞",
+      "title": "米国人の58%がキューバ攻撃反対、イランより不人気 米紙調査",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfU2R2SE92QkRLNk5NSTU5RUVzSWJ0LXp3cVhBdzZXNGlVeTFZTzU1ZnpvYjBwMVFLbURMZThQQVNTRVFmaGxBX185ZDQ3LTVFeWEtaENyRlNiVU1WVWowZWhtelg0aWdrdTMtSQ?oc=5",
+      "published": "2026-12-30T01:09:51+00:00",
+      "summary": ""
+    },
+    {
+      "id": "7f69a830ec4524fb",
       "source": "asahi",
       "source_name": "朝日新聞",
-      "title": "中国軍が大規模海上演習 元豪少将「第1列島線への展開、流血伴う」",
-      "url": "https://www.asahi.com/articles/ASVDS1JD3VDSUHBI00WM.html?ref=rss",
-      "published": "2026-12-29T02:00:00+00:00",
+      "title": "ロシア人への短期ビザ発給、欧州が大幅削減へ 日本への訪問者は増加",
+      "url": "https://www.asahi.com/articles/ASVDQ7T4KVDQUHBI00WM.html?ref=rss",
+      "published": "2026-12-30T01:00:00+00:00",
       "summary": ""
     },
     {
-      "id": "bd4a2d88ffb9587a",
+      "id": "6de0eb9a75461dcd",
       "source": "asahi",
       "source_name": "朝日新聞",
-      "title": "エヌビディア半導体迂回輸出疑惑、メガスピードを起訴 シンガポール",
-      "url": "https://www.asahi.com/articles/ASVDY04DQVDYUHBI00FM.html?ref=rss",
-      "published": "2026-12-29T02:00:00+00:00",
+      "title": "スカート姿で空飛ぶチョリータ 元気をくれるボリビアの女子プロレス",
+      "url": "https://www.asahi.com/articles/ASVDS45XLVDSUHBI00FM.html?ref=rss",
+      "published": "2026-12-30T01:00:00+00:00",
       "summary": ""
     },
     {
-      "id": "cc9cd96dd339a72d",
+      "id": "f251736b099fe4fa",
+      "source": "nhk",
+      "source_name": "NHK",
+      "title": "ガザ地区の死者 7万5000人超 冬の雨期で人道状況が悪化",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261230de99381",
+      "published": "2026-12-30T00:51:00+00:00",
+      "summary": "パレスチナのガザ地区では、停戦合意のあともイスラエル軍の攻撃で死者が増え続け、2023年の戦闘開始以降の死者が7万5000人を超えたと現地当局が発表しました。…"
+    },
+    {
+      "id": "e2f1df48f7fa67ab",
+      "source": "asahi",
+      "source_name": "朝日新聞",
+      "title": "北朝鮮の金総書記、キューバ攻撃を非難 トランプ氏には「良い感情」",
+      "url": "https://www.asahi.com/articles/ASVDZ004ZVDZUHBI008M.html?ref=rss",
+      "published": "2026-12-30T00:46:34+00:00",
+      "summary": ""
+    },
+    {
+      "id": "ef0262c4864254fb",
       "source": "nikkei",
       "source_name": "日本経済新聞",
       "title": "ｉシェアーズ 米国成長株式 キャピタル ＆ プレミアムインカム アクティブ ＥＴＦ[675A]の市場価格は「日経会社情報DIGITAL」。",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tdjN2UTUzMjNQSEVLVU9IalRBS2VnckFGc0VURlZDSXRfdWtGbjJzZHdIcGZRUHRtNVlsMHp6N2NMMk51bDBuUGZzMGlnUlhreWhCSmtNdER1MXJmdmRYX2FkWUs4T3NtaWgxcw?oc=5",
-      "published": "2026-12-29T01:52:30+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tcEFIU3JpMmk5WGl3YjFvQ0VobV8tLWtSWFYwMGE3Z1ZpNUdzWlIyZUFLUE1WelF2aTJ1TmxtNzRIOExYY0dVWmxUZ0IwcnNyS2tFR2FCYmhDLVNranVERFh2elBMdw?oc=5",
+      "published": "2026-12-30T00:45:00+00:00",
       "summary": ""
     },
     {
-      "id": "ace8d0996dc025b9",
-      "source": "yomiuri",
-      "source_name": "読売新聞",
-      "title": "国連安保理、米国のキューバ攻撃巡り緊急会合開催へ…キューバの国連大使が要請",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RU2pXM2xFRnY0VzF0RHphNXMzSG5aeFI0c0NtN1o4TmMtTi1FX180NVctZENjdF9UdFQtd1VHLVJ5cTAxdW5YVVNzdFdNNEN5YW1lS1hpVTBLNXZ5M2tKeEJR?oc=5",
-      "published": "2026-12-29T01:41:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "03f06ada8b4807b0",
-      "source": "mainichi",
-      "source_name": "毎日新聞",
-      "title": "プーチン氏、露軍ミス認める異例の対応 欧州の分断図る狙いか",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zalhkSWk1OG9nSWRRV09ldVM0c2szdi1sQXZseWZERzRqRm5qbWdsR2ZmdVRYX2dZc09HWVpOTHN1ZWVqWWJhRW5oY1JpNk91RHpFdXJvZ1YzeTMxTi1YZDF0RlQxMjI2?oc=5",
-      "published": "2026-12-29T01:32:53+00:00",
-      "summary": ""
-    },
-    {
-      "id": "83c807877ec08ef3",
-      "source": "nikkei",
-      "source_name": "日本経済新聞",
-      "title": "AIが変える国際政治と自民 企業が生む新たな力学",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vTF9oRFpHYWh4Y1hLd3lzMHVaTzI2aEFlb3VKdjhiRWlnWURQNWFOTjZWN3NsV2N5d1hCOWR5REpaZm9TWkpIWnA0bUZMWjctZkNNRnZVSDVpajQtUWlRYkppRTd4T0FWdFNGcg?oc=5",
-      "published": "2026-12-29T01:30:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "77201d9e096c6f49",
+      "id": "fd4443469b2effc3",
       "source": "nhk",
       "source_name": "NHK",
-      "title": "ロシアのミサイルが領空侵犯“技術的な不具合”プーチン大統領",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99160",
-      "published": "2026-12-29T01:29:00+00:00",
-      "summary": "フィンランドのストゥブ大統領はロシアのプーチン大統領と電話で会談し、ロシアの巡航ミサイルが領空を侵犯したことをめぐり、プーチン大統領から「技術的な不具合によっ…"
+      "title": "「ロシアがNATOの結束を乱そうとしている」 ポーランド首相",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261230de99386",
+      "published": "2026-12-30T00:42:00+00:00",
+      "summary": "NATO＝北大西洋条約機構の加盟国でロシアの無人機やミサイルの侵入が相次いでいる問題で、ポーランドの首相は、ロシアが相手国によって対応に差をつけることでNAT…"
     },
     {
-      "id": "930fa8e861b60488",
-      "source": "asahi",
-      "source_name": "朝日新聞",
-      "title": "【まとめてわかる】アメリカはなぜキューバを攻撃した？ 真の狙いは",
-      "url": "https://www.asahi.com/articles/ASVDY00KSVDYUHBI02GM.html?ref=rss",
-      "published": "2026-12-29T01:15:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "53b36e6803a16373",
-      "source": "nikkei",
-      "source_name": "日本経済新聞",
-      "title": "海外市場ビュー&米国株ピックアップ（12月29日）",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zSmFUZU55N2lfS3QyMlc4aER0dVZZbmpZcFhQT1FueG9oTnRGQ1B5OWNtNDFYNnlDbzk1dVRrY0lKYW1WNC13czBHRV83YTJEUnhncjQ3Q0lYTlZTc0xpSnZUZGw4ZWUySzg2OTEwaWdLUGZjajRORF9IZzVtZw?oc=5",
-      "published": "2026-12-29T01:11:14+00:00",
-      "summary": ""
-    },
-    {
-      "id": "81fd6b1e0d29d2c6",
-      "source": "mainichi",
-      "source_name": "毎日新聞",
-      "title": "トランプ政権が「強調」 キューバ無人機は「差し迫った危機」か",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ad0JwaHBaMGlFS2w2aFZVMURielA3UjhRTjM0N0JTYks4dGFxa2FHRExxcUZUZm80bkV0N3RLaGV4MzkzLTNySktrVXRHd2dKZ0wxazRUSTVmalFFSmJqd2hybmU2MFBy?oc=5",
-      "published": "2026-12-29T01:10:27+00:00",
-      "summary": ""
-    },
-    {
-      "id": "e21dc821a156d2b5",
-      "source": "nikkei",
-      "source_name": "日本経済新聞",
-      "title": "キューバ攻撃、米国が狙う短期決着の背後に「イラン化」リスク 台湾有事の懸念も",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CRUZQOTBKaEpSYUJaOU53cWhoX19qTF9BS2F3dERqRVg1OEV2ckp6QUpaZlQyRWt6a2w4X0VIX3p6c0oxSUJ0Wm5HWW4xWkV6eDc4MEhja2ZURGlhWW5MWGV6MlhhWTQ?oc=5",
-      "published": "2026-12-29T01:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "3c79d95c57d69283",
-      "source": "asahi",
-      "source_name": "朝日新聞",
-      "title": "宇垣美里さんを救ったフィクションの世界 「推しは私の背骨」なぜ？",
-      "url": "https://www.asahi.com/articles/ASVDV2HBZVDVUHBI017M.html?ref=rss",
-      "published": "2026-12-29T01:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "e72ae7627531ead0",
+      "id": "642ed5265e55a8a7",
       "source": "nhk",
       "source_name": "NHK",
-      "title": "キューバ滞在の日本人全員の安全を確認 茂木外相",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99175",
-      "published": "2026-12-29T00:59:00+00:00",
-      "summary": "茂木外務大臣は29日午前、SNSにメッセージを投稿し、キューバに滞在している日本人およそ40人全員の安全を確認したと明らかにしました。"
+      "title": "アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261230de99350",
+      "published": "2026-12-30T00:24:01+00:00",
+      "summary": "アメリカによるキューバへの軍事攻撃をめぐり、国連の安全保障理事会で緊急会合が開かれ、アメリカの代表が攻撃は正当だと主張した一方、各国からは国際法違反だとする非…"
     },
     {
-      "id": "146bae0ac652fd58",
-      "source": "nikkei",
-      "source_name": "日本経済新聞",
-      "title": "トヨタ株が小動き 米国のキューバ攻撃後のドル買い一服",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xaW5hV1FyNEFWWGZtdnU2dUs2bkREclR6ZjEyYVpLVUJvWXpvMFpwVExCYURDVFNRc1J2RkFjY2wxdndFV3ROZVJMam56ZTFHekd5TjFFcnF0b3p1UDI0TERCYm9TUjR6a1FvbQ?oc=5",
-      "published": "2026-12-29T00:48:01+00:00",
-      "summary": ""
-    },
-    {
-      "id": "5873cecfba9a2237",
+      "id": "3b331b4351d47f82",
       "source": "mainichi",
       "source_name": "毎日新聞",
-      "title": "世界初の2回連続7重跳びも 日高煌人さんの3記録、ギネス認定",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lV0I5SXFNanVRT1hsWm1GMl9HamhzY3BPTERkQldOVVRRQTBXd3lyWFRqejJScm1seHBrN1QwRDRiTFRIeWtSLWw4SjJIRzFGeC1Xb25YdGxCZGk0VjZxeldfMU5WanJN?oc=5",
-      "published": "2026-12-29T00:45:00+00:00",
+      "title": "金正恩氏「野蛮な主権侵害」 米国のキューバ攻撃を非難",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kczBsdEk1bEFtNC1xemVMd0V4WVl6ZUhLZEhlQzlxcXVWSWhSUHVjWUxfZjd6b2hYc0ozNVFNR0ZLQjBNZmdvellHbjItbzUwVGpvNlBIRlVIdE9iMl9sNXAzaXNoaUVR?oc=5",
+      "published": "2026-12-30T00:05:07+00:00",
       "summary": ""
     },
     {
-      "id": "5ff806f73fd44601",
+      "id": "125dacde72327a51",
+      "source": "asahi",
+      "source_name": "朝日新聞",
+      "title": "米国で広がる食料無料配給への依存 物価高とトランプ政権の援助減",
+      "url": "https://www.asahi.com/articles/ASVDX25WPVDXUHBI03RM.html?ref=rss",
+      "published": "2026-12-30T00:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "9c1a2bfd4efeb230",
+      "source": "asahi",
+      "source_name": "朝日新聞",
+      "title": "キューバは「非対称の脅威」 米と再断交、専門家が語る現体制の行方",
+      "url": "https://www.asahi.com/articles/ASVDY412GVDYBQBQ04CM.html?ref=rss",
+      "published": "2026-12-30T00:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "deee8f87b54bdbc3",
+      "source": "asahi",
+      "source_name": "朝日新聞",
+      "title": "キューバ作戦に慎重だったルビオ氏、沈黙のバンス氏 世論は反対多数",
+      "url": "https://www.asahi.com/articles/ASVDY6KC9VDYUHBI01MM.html?ref=rss",
+      "published": "2026-12-30T00:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "72b1105bda0acd67",
+      "source": "nikkei",
+      "source_name": "日本経済新聞",
+      "title": "米国個別株騰落（29日） モデルナ6.8%高 イオンキュー8.3%高 コインベース1.7%安",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xUXpTWWdNYm90dkM3WTBPUUE5cFowY3dHam9pMkZMcUwzQzhiemlDRGFvaFFaT2E1eFJEczlkSWgxd2JjV0xNLUFWMVVYNXF3ZHgta2x3NHVvSW9kR1NwYnVnQmZrVTNuNHpNSXJvd3dMS3NhUmF3a0tOUDFnQQ?oc=5",
+      "published": "2026-12-29T23:15:13+00:00",
+      "summary": ""
+    },
+    {
+      "id": "1402dfd82be4ad65",
+      "source": "nikkei",
+      "source_name": "日本経済新聞",
+      "title": "日経平均株価、米半導体株安が重荷に（先読み株式相場）",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fel9LV0x0ZVVFX09TZ2xpa1JSSUNPZmZNTlkzWXNkMHJyVm55Z1pXLVhxMXJqdzFXaFRoRk53b3IyaXhtX2N5NFRrY2xSeGdwNmIzV2VySE5qM1JHeUFEd1Jwb2Rma3JHWE5pRg?oc=5",
+      "published": "2026-12-29T23:09:52+00:00",
+      "summary": ""
+    },
+    {
+      "id": "1ef9d015c3ec214e",
+      "source": "mainichi",
+      "source_name": "毎日新聞",
+      "title": "WSJ日本版：ロボットの実戦配備急ぐ中国、米国をリード",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84cFNDRUpjcnVZelVPellxYTZmTW81ZW54YWdlR2V6LVRSRDBkQWJROXBaME85S2RZUjdCblRiLUYxWHpoNFRzZTZRMUZlR1FKbWktRU4zOVNfem9NdUNIQVZ2OWt6YUli?oc=5",
+      "published": "2026-12-29T22:33:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "f72337147a6f6c5c",
+      "source": "mainichi",
+      "source_name": "毎日新聞",
+      "title": "伊達政宗の湯守、34代目は世界へ挑む 仙台・秋保温泉「佐勘」",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01OEdmb05iMmdVNGd5LVY0X1c2WG1xRklFMzh1N3NuUm5LNFByQ20yeDVVbF81bDI0NUxaWnVYaXVMREFoY3c0QnlUM2tLaFlIaU5fT1A3bmtYU0VuT1UwSElEejNaMzM0?oc=5",
+      "published": "2026-12-29T22:15:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "e97324bdf903bf98",
+      "source": "asahi",
+      "source_name": "朝日新聞",
+      "title": "キューバ攻撃に安保理で批判相次ぐ 米、原発などが「危険に」と主張",
+      "url": "https://www.asahi.com/articles/ASVDY755MVDYUHBI002M.html?ref=rss",
+      "published": "2026-12-29T22:03:05+00:00",
+      "summary": ""
+    },
+    {
+      "id": "6b14b5d1e44cbf34",
+      "source": "nikkei",
+      "source_name": "日本経済新聞",
+      "title": "米国株、ダウ続落し25ドル安 半導体株の売り優勢 ナスダック続落",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LOUxkUk52bHFJVGZfM0RfTURJejl0MzNPQzhMTC1nY21SXzZFU2ViR0Mta3ZGTThvUGFFaXl0THZ6YVFtYmhwclhGQ0lqUkNtRTdLSTZ2Z1pjQWR3U0RvcjYxQ2ljeU1VTVNxUg?oc=5",
+      "published": "2026-12-29T21:34:23+00:00",
+      "summary": ""
+    },
+    {
+      "id": "42a8b371b961af2c",
       "source": "yomiuri",
       "source_name": "読売新聞",
-      "title": "米軍制服組トップ、キューバ空爆は「悪天候の週末の最も暗い時間帯」…民間人のリスク「最小限に」",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SdjlXc2xIcDA0MVotcHkxZjdxUkVoLS1wOVBhWGIwUUJpcjl5NzVUYjY5Ymtsb1NQb0NYVExwRUtfbGRGNjRHRTZCRm1FM0FRVzNUT3FMT2JpOTRqR2xxcFhR?oc=5",
-      "published": "2026-12-29T00:21:00+00:00",
+      "title": "ＮＹダウ続落、終値２５ドル安の５万４５５ドル…米長期金利の上昇が重荷に",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MZms3aG1jYm9nSHpuZXlQVHJpOTMzUWxQZUloUlc0MWJxRnZNVWR2UVJodDVhVDlUaFZ4Qi1sTldVeDFraG5yN2ZLWlFsQkNtbjd5QkRZcFdZbFFVVGpoTTU3VTQ?oc=5",
+      "published": "2026-12-29T21:31:00+00:00",
       "summary": ""
     },
     {
-      "id": "d95e7b071ffb33f5",
+      "id": "7a447fdd84beeb1d",
       "source": "mainichi",
       "source_name": "毎日新聞",
-      "title": "欧州主要国がトランプ政権批判 EU、名指し避け「国際法違反」",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wYUtyeHk4aUFTVThLUlZMck5uTTVFZ3F0cTYyLVJoT2VNUkwwN29jczd2QUZoRWV3OEVCN3MteDBfZlBwclNQQnVZVGREZnpialRUaHhnU1laRTRFX2dYODlWMzBpWDFP?oc=5",
-      "published": "2026-12-29T00:14:49+00:00",
+      "title": "欧州視察離れ蔵内氏同行 福岡・辞職県議 旅費 33万円高く",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2bjBabjNIeUxQdFotZkwwQ3Fnd1VveTVGWUJwdU84Y0RiTEpnVnNNVDZmM3haUG1MUDNJdHBrWW5SS0VlQmZvb2p5eTdITlc5RXp1bF9wM0JmbmNCNldMNnpNMFFXbkVQ?oc=5",
+      "published": "2026-12-29T21:30:16+00:00",
       "summary": ""
     },
     {
-      "id": "ce2404fc682f6211",
-      "source": "nikkei",
-      "source_name": "日本経済新聞",
-      "title": "米国個別株騰落（28日） USAレア・アース13.1%高 アレス0.8%安 ストラテジー3.4%安",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoc01UMURjQVV4ZUJDd1VDWjlRSGdYdG9hTFFKb0ZSSzgxNkRCQlQ3Z3FCUVhOd2RkeGh1cEYzRmJpOXYwRlF6eVlDV0Q4dUV3ZUlpV2tabzJTMmRiaWlxdlhuUTRpYjVTNWxtTWE5SHp5UW1KNjRudDhzM25DQQ?oc=5",
-      "published": "2026-12-28T23:17:27+00:00",
-      "summary": ""
-    },
-    {
-      "id": "4f0750dbd2e10186",
-      "source": "mainichi",
-      "source_name": "毎日新聞",
-      "title": "中国自動車：インドに浸透する中国サプライヤー ──地場メーカーで花開く中国の技術 湯進",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vY2lUZTN0Ukt4cENGZmFmWmV4UmlHLTkzZTAtQ0lCQkpwWnFheGZ4OHh0dF9SNkxDTkxEbHJQMndiUjJkUVVTQVRHNjVqXzBMNF9LR1J4cXd1dXo0VXZFY2JWYUE1R0lHbXVWbm15WnhWS1hqR1pSSURwUllYeFE?oc=5",
-      "published": "2026-12-28T23:05:12+00:00",
-      "summary": ""
-    },
-    {
-      "id": "85a0cf631410f687",
-      "source": "asahi",
-      "source_name": "朝日新聞",
-      "title": "プーチン氏、フィンランドへのミサイル侵入認める 技術的原因と釈明",
-      "url": "https://www.asahi.com/articles/ASVDX7FTRVDXUHBI001M.html?ref=rss",
-      "published": "2026-12-28T22:45:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "b1d70b5abd181606",
-      "source": "mainichi",
-      "source_name": "毎日新聞",
-      "title": "経済プラス：過去最大の為替介入に3度の利上げ なのに続く円安、打つ手は？",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XTUpwNVdiLUttMkpOM0I0akRybjdmYWszNjhOanRrM0h3VVB4bmM2MmpubjJockFuRkplTkJZSWY1X19MVW05OTJDM2x5cTBTcHAtRXJDMGpHT2J3Nzhra1FJWDhlSzRo?oc=5",
-      "published": "2026-12-28T22:30:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "55c65bf67bf0571a",
-      "source": "nikkei",
-      "source_name": "日本経済新聞",
-      "title": "今日の株価材料（新聞など、29日）米国がキューバ攻撃、軍事施設など空爆",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRVDZJVVBIdTRwcWRORVlMeXNuQW1Yd0dmU2ExV0JIYkdKaHZVaFFXNk5GN0lTeWxScXBEY1NUb0FVNDdobmNyMTdES2VOcXZHREh2NlVsSjE2YWxoMUNvaEZwbFhsR1FsMW1oaQ?oc=5",
-      "published": "2026-12-28T22:05:59+00:00",
-      "summary": ""
-    },
-    {
-      "id": "b4d9ab8763240742",
-      "source": "asahi",
-      "source_name": "朝日新聞",
-      "title": "窓も屋根も吹き飛び… ロシア関与疑惑、セルビアの爆発現場を訪ねた",
-      "url": "https://www.asahi.com/articles/ASVDV35NMVDVUHBI00LM.html?ref=rss",
-      "published": "2026-12-28T22:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "f219cd57fc703092",
-      "source": "asahi",
-      "source_name": "朝日新聞",
-      "title": "欧州で相次ぐハイブリッド攻撃 暮らしに影響、イランやロシア関与か",
-      "url": "https://www.asahi.com/articles/ASVDV3JKVVDVUHBI01RM.html?ref=rss",
-      "published": "2026-12-28T22:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "77d4c326d6228511",
-      "source": "mainichi",
-      "source_name": "毎日新聞",
-      "title": "英語を学び、世界を広げるツールに 翻訳者・松丸さとみさんに聞く",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxUmJXbkJwck93Q3p4NTEyQkNodWtUN1FyTnZiQU1OZU14Q0NUNk1INFFqNzlfWG5WdmV5Q1BwS3pCSllfNEF4MU8tY3Y2cmlqVzZtRklZZzhoeFhNcHplOFRwek5iVHpN?oc=5",
-      "published": "2026-12-28T22:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "c33cebdb1faf0d0c",
+      "id": "2844f804bc510309",
       "source": "yomiuri",
       "source_name": "読売新聞",
-      "title": "ＮＹダウ終値は５７ドル安の５万４８１ドル、キューバ軍事攻撃で地政学リスクへ警戒感",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5WVk3SGdSc1pfS3cwRHVMMWNmQlRYdnZ0VU9JQXowajV2Uzd0YmVLNjBwSG90TmNUdmVFeWtDOGFET05NYlFaNUpLQjBPempsejItcV9XVGVjQ2FGdGN6ekZDSTA?oc=5",
-      "published": "2026-12-28T21:50:00+00:00",
+      "title": "長野・塩尻の建築工事業「エヌエス商事」が自己破産申請へ…能登半島地震復旧の特需から一転",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02ZTFZdHhOSWQ3RU1PbUtlSGE2ZktNc0dkT016YXJuUXlwS1REQnNuSWFIX2VDSTh5akE2T3YxdXgtSlVOREsxd09zaEJsMVNsdUlCVmNSb0Q3a3pZTEhTakliNDk?oc=5",
+      "published": "2026-12-29T21:30:00+00:00",
       "summary": ""
     },
     {
-      "id": "dc99039e33a9195b",
+      "id": "2caa8e10f8b639e4",
+      "source": "mainichi",
+      "source_name": "毎日新聞",
+      "title": "ニュース知りたいんジャー：すごし方いろいろ 世界のお正月",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xcHhrWFBESDBpZEo3T0lzM0Q1SG1QUG8xWlo3Qkhsc2g5VHV0cnNhOGNhM2tZZDQyMURwU3FpNkpmMHNUQm9iUU1nUE44WjRnQlNpeTk3Ry1BOTN4cDl0VXc3eV93czNVekthWjVEN0VCZw?oc=5",
+      "published": "2026-12-29T21:03:24+00:00",
+      "summary": ""
+    },
+    {
+      "id": "74084e50157ace75",
       "source": "nikkei",
       "source_name": "日本経済新聞",
-      "title": "米国株、ダウ反落し57ドル安 キューバ攻撃を警戒",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82bDVZX3ZCY1lRSE1ZeTZMcEF3Z1RRRzJFVXo0Ti16dGh1N2NCbFNzTXRHRUtnNmJqWDRRMVgtQjVtbEsyTTBFcEhDeUJqVF83ZlE5SS0xcFhXdnB4TWhPSjVrVklxOWJvQUNZYg?oc=5",
-      "published": "2026-12-28T21:33:45+00:00",
+      "title": "キューバ攻撃で国連安保理が緊急会合 中ロ非難、米は正当化",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mTHlFc3hFZ2lNUk1JX0JJeU9GVHFYeE55bFVjeUtRRW84VkdKZTRWREhzRkZhTjRtWE14SlhrZGYybXZtSmVXOFQ5aHl0bWZLQTFycVhSQ0NESWtfU1paQ1pyZ3MxZmxjTDRSZw?oc=5",
+      "published": "2026-12-29T20:54:00+00:00",
       "summary": ""
     },
     {
-      "id": "c54acc1dde4bda3e",
-      "source": "asahi",
-      "source_name": "朝日新聞",
-      "title": "ハバナ港の倉庫にステルス機から誘導弾32発 未明のキューバ作戦",
-      "url": "https://www.asahi.com/articles/ASVDX6VBJVDXUHBI02FM.html?ref=rss",
-      "published": "2026-12-28T21:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "dcd91c5b94fdd745",
-      "source": "yomiuri",
-      "source_name": "読売新聞",
-      "title": "「森林浴オフィス」健康や仕事にどう影響？…住友商事や東京建物、トヨタが実験",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwYmNqaWlvM2tONjZHbElPQlRObEJZVmtwa1cwT05VY1B5QTBVYjlpOHNwcXd3Z2JEel9yazBEczBsa2NtdnVWbjVUMlNINnVnM05IdlozZnVjU2NoclBBa0h2Slk?oc=5",
-      "published": "2026-12-28T21:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "35bf7e391e2bcb14",
-      "source": "nikkei",
-      "source_name": "日本経済新聞",
-      "title": "米識者「キューバは27年1月まで抵抗か」 米政権は「イラン教訓学ばず」",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PUUc0anlhWTFVd21Cb3BkQ2FzRDlkSDVpX2o1aElIbmN6QUhRXzk1SnJfQXZ0ekVTaFFtQkEtbkRJZ0V5Z2lvU1FpZDAtc2Ixa2NoMUxMQ2J6QnIwSHplRTU4SVVYTzU5dHk2OQ?oc=5",
-      "published": "2026-12-28T20:54:19+00:00",
-      "summary": ""
-    },
-    {
-      "id": "334dba59afb73f41",
+      "id": "e6d4b4ccc20bc636",
       "source": "nhk",
       "source_name": "NHK",
-      "title": "ロシア大統領がスロバキア首相と会談 欧州の結束にくさびか",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99154",
-      "published": "2026-12-28T20:28:00+00:00",
-      "summary": "EU＝ヨーロッパ連合が1月からロシア産の天然ガスの輸入を段階的に禁止するのを前に、ロシアのプーチン大統領は、輸入禁止に懸念を示すスロバキアのフィツォ首相と会談…"
+      "title": "日本の新駐ロシア大使 北海道新聞記者の即時解放を求める",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99322",
+      "published": "2026-12-29T20:53:00+00:00",
+      "summary": "新たに着任したロシア駐在の宇山大使は29日、ロシア外務省の高官と会談し、治安機関に拘束されている北海道新聞の記者の即時解放を強く求めました。"
     },
     {
-      "id": "c01ed22cc89f365e",
+      "id": "059581eb4d351fab",
       "source": "nhk",
       "source_name": "NHK",
-      "title": "米キューバ攻撃 経済への影響“限定的”見方も金融市場は注視",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261228de99121",
-      "published": "2026-12-28T20:13:40+00:00",
-      "summary": "アメリカがキューバの軍事施設を攻撃したことをめぐり、政府関係者の間では進出企業の数や貿易量を踏まえると、日本経済への直接の影響は限定的ではないかという見方が出…"
+      "title": "ラウル・カストロ氏“米軍に生け捕りにされないよう指示”",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261230de99339",
+      "published": "2026-12-29T20:36:00+00:00",
+      "summary": "イギリスの新聞テレグラフは29日、キューバ外務省に近い情報筋の話として兄のフィデル・カストロ氏とともにキューバ革命を主導したラウル・カストロ元国家評議会議長が…"
     },
     {
-      "id": "45bc05f767a1ef58",
-      "source": "nhk",
-      "source_name": "NHK",
-      "title": "【政府対応】米キューバ攻撃で現地の日本人保護に万全期す方針",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99142",
-      "published": "2026-12-28T20:11:29+00:00",
-      "summary": "アメリカがキューバの軍事施設などに攻撃を行ったことを受けて、日本政府は、情報収集を進めるとともに、現地にいる日本人の安全確保に万全を期す方針です。"
-    },
-    {
-      "id": "cf4c556380b38bf9",
+      "id": "081329b0b68d8403",
       "source": "nikkei",
       "source_name": "日本経済新聞",
-      "title": "NY商品、原油続落 米のキューバ攻撃は需給に影響しないとの見方 金は反落",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iZnBENU1PYkd5aVNsQ3RYRG9TT2d5bGNNcWdUelA5LXE1UVFFVkJZcGRFQVRTWVVGaXVPbUx5clJDR1pPM3ZBek9JclJodlBwLU44Q3J4bWtJcHhhYVNfakNVSHRyUHl4akRaUA?oc=5",
-      "published": "2026-12-28T20:09:53+00:00",
+      "title": "米国株取引どう変わる？素朴な疑問をやさしく解説「米国株Q&A」",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HSGdKWHVvZ1FwTWN1V3FxV0lCZU8tVTdmenY1c3haYTVBck01UFNZOXAxZTR2VXplaWtVdzZUM19jaVh4dmFYWldPWUJNb2thNkJLRUZ4ajI?oc=5",
+      "published": "2026-12-29T20:11:45+00:00",
       "summary": ""
     },
     {
-      "id": "578296bb66d2b3bb",
+      "id": "36abc73bb4101731",
+      "source": "nikkei",
+      "source_name": "日本経済新聞",
+      "title": "米国株15時、ダウ続落 金利上昇を嫌気 ハイテク株に売り",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RWDhUVV9uOGQ0cU5UblNWalNkYklES1VtVHluZ2ExWEFxRGdDTW1BX293R0R0TDJySXVranAxYW5Ja2dNeU4tWFBjNlV5Q2NQMEExQlJBNm9JNmthRjZwNkdpMnVDQm4zNjhnag?oc=5",
+      "published": "2026-12-29T20:06:38+00:00",
+      "summary": ""
+    },
+    {
+      "id": "88bf67d425b42b9e",
+      "source": "nikkei",
+      "source_name": "日本経済新聞",
+      "title": "日本車26年世界販売、インド市場が中国逆転 強まるエンジン車頼み",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMWmFwYkxVZ1NBVmsxTHJfcE5udWI5Sk9rNW8taTFFWTE3ajRnekQyYm91dkdBaWdhMUNCQ0F0eFdsbUJ3a3hXQTkteTIwNldIS3JtRExRXzMtaFY0U3laVVBNVVIzTUc3YV93VA?oc=5",
+      "published": "2026-12-29T20:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "e62dc0759424bbef",
+      "source": "nikkei",
+      "source_name": "日本経済新聞",
+      "title": "三菱商事、米国でIP輸出に再挑戦 「流通まで関わる」に勝算",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vZjhlSGZCLUNUUzNqbGxIMGpfaGZwYjNPNG1pQS16eDB6ekpTWWdjUGs0TTN1R2NjT2ljSnRHWHh4cmpzV1RrSGE3OTQ5bmhacjhOWFZ2VndEbUFmMHFaMEtESVZ0eUpwTEpMcw?oc=5",
+      "published": "2026-12-29T20:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "e963492a9ce19d49",
+      "source": "yomiuri",
+      "source_name": "読売新聞",
+      "title": "米国のキューバ攻撃を各国批判、マクロン氏は「国際法違反」と明言…「懸念」示しつつ明言避ける国も",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtWDdBSVdndGx3bC1Qb1lxY0VERFFGcjdLX3c4OFFYQ2lNZ3l3WHBUQXRwM0pESnN1dHBlaG5NM2xrNEJtN1VNRlM0bGZpZ0FXSi1yXzF3MkEzcHhCbHhORXN3?oc=5",
+      "published": "2026-12-29T20:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "19565e1c287d02ec",
+      "source": "yomiuri",
+      "source_name": "読売新聞",
+      "title": "キューバ移民２世のルビオ氏、体制転覆の必要性示唆…かじ取りは次期大統領選への試金石に",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wc1JxX1g2cnhXRmZIYzI3NGlOcDlGSnVsX1hOTVowVG1LSEtCV01DRkI3blNIUnJJQldZQUwyWFcwU08zNDR3OHhRU0xhUHM0MlA0ejRkZndrQUxZVFM2Ykp3?oc=5",
+      "published": "2026-12-29T20:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "29f0f2221e5d3284",
+      "source": "yomiuri",
+      "source_name": "読売新聞",
+      "title": "尖閣周辺で活動した中国海警船、南シナ海へ「越境投入」…フィリピンとの領有権争いに苦慮か",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KNUU1WGVYYnpxa0hfQzUyRXBVRVpjT3J3M0hQVkVFZ3phTWZxTzcwcXYxTTFLM1FmeVhOcEhZNDdnQVhlcnpEYk9uYURDa2xUSFlhQU5iYTNrbGVlNU1CLUdn?oc=5",
+      "published": "2026-12-29T20:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "0337fff413377b3d",
+      "source": "yomiuri",
+      "source_name": "読売新聞",
+      "title": "トランプ大統領記者会見要旨",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1Rm5LSnEyWjRzX283eUNfcE5hZWFKSDNRN2UxdlYwYXNLUWpJdllsei1rMmFOVWxxajRDZWxHRjB4akdRMXV6SkhmdHFqdDlmLVJNaFpScExJbHV2V1ZSQWxn?oc=5",
+      "published": "2026-12-29T20:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "76da43979f174c8c",
+      "source": "yomiuri",
+      "source_name": "読売新聞",
+      "title": "証券担保ローン 上限１０億円に 大和証券Ｇ 「株高でニーズ広がる」",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UcjlHOWw1Yk5lbXp6SEJMUldWcERCVVh2MDZyQmx2TnNGRGRzNjB6UGlJd1B6QjU2bWRqd2VXdDRKdkFkXzZ0bnRiRUV2X1J0alpkenZ2ai1UdkUzOFh2NFp1dHk?oc=5",
+      "published": "2026-12-29T20:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "522de8a95dd6da34",
+      "source": "yomiuri",
+      "source_name": "読売新聞",
+      "title": "大法院長弾劾理由 補足要求 韓国憲法裁…４９大学、非難決議採択",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpcmtWSFlOZWtCYl92WXFMOVQxRFRLR2FHNmd1S3M5eFJZc3VGZlZWQVRBb2IyVktLTzhWb181NXlsSFlNWXA2YWczMTJGc25YdEdNSEFpUDJVUndiWnpEOWx3?oc=5",
+      "published": "2026-12-29T20:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "f9f2d9e5aa1262d7",
+      "source": "yomiuri",
+      "source_name": "読売新聞",
+      "title": "「反共」の勲章欲す…米外交問題評議会上席研究員 チャールズ・カプチャン氏",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xUnpqMDZaZHIxNjM4Snp6SGF0eDVBMkRUMFNHWGdCamY0LVZ2bDhBNkVpRnMzVDJpTTllalY5WHZSU2M0VklvN29SY3dEejJTM3ZKdnRtN3NsaUFfNWQyXzZB?oc=5",
+      "published": "2026-12-29T20:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "7e2b71549b105013",
+      "source": "yomiuri",
+      "source_name": "読売新聞",
+      "title": "イスラエル ２年予算案提出 与党、政権維持狙う…不成立なら解散",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nQ3A5R0RRU2p1ajVpOWgtTUotLUp5ZTJYUU5mRW54V3g5TW1WWHphOVhDbHpJd3pRWnhnV3JSQzRpMDJHVnFWSzVGbUI4MWJYNlM2c2Zxd3Vmem1FQzhKa3Fn?oc=5",
+      "published": "2026-12-29T20:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "db8915ef05f18fca",
+      "source": "yomiuri",
+      "source_name": "読売新聞",
+      "title": "「バンス氏反対せず」 トランプ氏説明",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlWklyUHZkR19kUzBhLWxfOVliTlpFSmFPX1pPSDNHVVFwazBKN3pJTTUwR1dZM0FIZFB1dG9ZVzlWR1p5MHFueUFNWmdPNWEyZkhhUThONUVadEhzX21RLVRR?oc=5",
+      "published": "2026-12-29T20:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "d92c5e8c86949575",
+      "source": "yomiuri",
+      "source_name": "読売新聞",
+      "title": "［スキャナー］米軍のキューバ攻撃、「米への脅威」に疑念…無人機「高度なものには見えない」の見方も",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wU2ZMblhENHI0QnZxVGN5YXpubXlCamNfNWRNTzVnMGhPM2hZbXBkbkdMQmtSdGRobHlTUDhVekJKaHpLZUZGdm4ta3JKa01tZDZRVUFvT0YtWFRCMjdjQmx3?oc=5",
+      "published": "2026-12-29T20:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "1bb5d18f153ee291",
+      "source": "mainichi",
+      "source_name": "毎日新聞",
+      "title": "欧州視察の訪問団離れ、別行動の蔵内氏に同行 辞職の福岡県議",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HOGZnV1hRS2tfN2JUeVNFUGRMdEJoVHR1TThvNXQ4UWUtSWVDc3pxa2JrUFlkY2xpT2FaOU5ubDFCdDlEQmpFT3JEN1B3U2tQNThnWS01dDBObGRPN05tSEtVWGVBV1By?oc=5",
+      "published": "2026-12-29T19:30:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "75d10fac809c6f99",
       "source": "asahi",
       "source_name": "朝日新聞",
-      "title": "米国が攻撃してもキューバの体制転換は困難？ 専門家が語るその理由",
-      "url": "https://www.asahi.com/articles/ASVDX43P8VDXKBGQ0MFM.html?ref=rss",
-      "published": "2026-12-28T20:00:00+00:00",
+      "title": "プーチン氏「米の武力行使は国際法違反」 キューバ大統領と電話協議",
+      "url": "https://www.asahi.com/articles/ASVDY5SHXVDYUHBI01LM.html?ref=rss",
+      "published": "2026-12-29T18:15:00+00:00",
       "summary": ""
     },
     {
-      "id": "7e15de393c2aebdd",
-      "source": "yomiuri",
-      "source_name": "読売新聞",
-      "title": "三菱電機がＡＩなどデジタル人材育成、レベル評価し最高年１００万円支給へ…２万人目標",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0MkNUMXprcGFXYkdlU2V4dExINW9vQTQwRmE0dEp3S2ZJZnNRZTlLZ2hBZ1hUTEtHdE1RQWpSUmd3M3M5YmFOb2VTQU1wN3QxdHZiSjdjN1hFMko0TFRWc29RWGk?oc=5",
-      "published": "2026-12-28T20:00:00+00:00",
+      "id": "d53d7f361580fe00",
+      "source": "mainichi",
+      "source_name": "毎日新聞",
+      "title": "バスケットボール 全国高校選手権 男子決勝 開志国際、4大会ぶりV",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KTjFsc1d1ckkzaV9kcHBxZmg3N0JRcEZXVUlRRmtTYXJSd0RkalQ0ZFlIZk9CWE85V1NVM0tobUJzbVExbXY4T2hvVWFOb0I2WktNTFdveW11V0d2QnpJWm8yQVQtcFM3?oc=5",
+      "published": "2026-12-29T17:01:17+00:00",
       "summary": ""
     },
     {
-      "id": "f1021a3de9e90a68",
-      "source": "yomiuri",
-      "source_name": "読売新聞",
-      "title": "圧力かけ夜間にキューバ奇襲、ベネズエラ攻撃の成功体験が後押しか…体制転換につながるかは不透明",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44M1k0WXFMNWdVaGVBOXNPeVFaY3RNOTFqR0JrMGc3M2lFNU94Q2ctMEl2MEdfNjlsMzhEUEhPZmFiX1BRUTYxaER0Wi1udmhDcVA0MW9nRWlaZnZ0MTNnWGhn?oc=5",
-      "published": "2026-12-28T20:00:00+00:00",
+      "id": "371a7dce0b839ca0",
+      "source": "asahi",
+      "source_name": "朝日新聞",
+      "title": "新任の宇山駐ロシア大使、今井記者の即時解放求める ロシア外務省に",
+      "url": "https://www.asahi.com/articles/ASVDY4G12VDYUHBI021M.html?ref=rss",
+      "published": "2026-12-29T14:23:12+00:00",
+      "summary": ""
+    },
+    {
+      "id": "b16c25494067a67a",
+      "source": "asahi",
+      "source_name": "朝日新聞",
+      "title": "韓国の旅客機着陸事故から2年 遺族ら真相究明と責任者の処罰求める",
+      "url": "https://www.asahi.com/articles/ASVDY4FLCVDYUHBI00WM.html?ref=rss",
+      "published": "2026-12-29T14:13:13+00:00",
       "summary": ""
     }
   ]
